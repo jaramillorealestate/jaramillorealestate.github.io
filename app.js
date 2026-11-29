@@ -1197,6 +1197,46 @@ const pages = {
     hideRecorrido:true,
     details:false
   }),
+  carmenViboral: () => propertyPage({
+    draft:'DISPONIBLE · SE ESTUDIA PERMUTA',
+    name:'Casa campestre en El Carmen de Viboral',
+    location:'El Carmen de Viboral · Oriente Antioqueño, Colombia',
+    price:'$850.000.000 COP',
+    usd:'Precio de venta en pesos colombianos (≈ USD 200.000 como referencia).',
+    heroImage:'assets/casa-carmen-viboral/01.webp',
+    heroAlt:'Fachada de la casa campestre en El Carmen de Viboral rodeada de montaña',
+    storyHeading:'Techos a doble altura y ventanales al bosque.',
+    story:'Una casa campestre de 210 m² sobre 3.400 m² de tierra cercada, con quebrada natural y zona plana, en El Carmen de Viboral. La sala y la cocina a doble altura se abren al bosque con grandes ventanales, y la casa suma dos habitaciones, dos baños, oficina, cuarto útil con claraboya y espacio para chimenea. Tiene baños y pisos terminados y algunos espacios en obra gris, para terminarla a tu gusto.',
+    facts:['3.400 m² / 36.597 ft²','210 m² / 2.260 ft²','2 + oficina','2','Fibra óptica','Se estudia'],
+    labels:['Lote cercado','Construcción','Habitaciones','Baños','Internet','Permuta'],
+    uses:['Residencia permanente','Segunda vivienda','Trabajo remoto','Vida en el campo'],
+    recorridoHeading:'Entra conmigo a la casa',
+    videos:[{src:'assets/casa-carmen-viboral/recorrido.mp4', poster:'assets/casa-carmen-viboral/video-poster.jpg', title:'Casa campestre en El Carmen de Viboral · $850 millones COP'}],
+    gallery:[
+      {src:'assets/casa-carmen-viboral/01.webp', alt:'Fachada de la casa campestre en El Carmen de Viboral', caption:'Fachada y acceso'},
+      {src:'assets/casa-carmen-viboral/02.webp', alt:'La casa vista desde la ladera', caption:'La casa sobre la ladera'},
+      {src:'assets/casa-carmen-viboral/03.webp', alt:'Sala y cocina a doble altura con ventanales', caption:'Sala y cocina a doble altura'},
+      {src:'assets/casa-carmen-viboral/04.webp', alt:'Habitación principal con ventana a la montaña', caption:'Habitación'},
+      {src:'assets/casa-carmen-viboral/05.webp', alt:'Baño terminado con mueble de madera', caption:'Baño'},
+      {src:'assets/casa-carmen-viboral/06.webp', alt:'Cuarto útil con claraboya', caption:'Cuarto con claraboya'},
+      {src:'assets/casa-carmen-viboral/07.webp', alt:'Pasillo interior con ventana', caption:'Pasillo'},
+      {src:'assets/casa-carmen-viboral/08.webp', alt:'Esquina exterior con vigas', caption:'Detalle de vigas'},
+      {src:'assets/casa-carmen-viboral/09.webp', alt:'Sendero de grava junto a la casa', caption:'Sendero de grava'},
+      {src:'assets/casa-carmen-viboral/10.webp', alt:'Lote cercado con vegetación', caption:'Parte del lote de 3.400 m²'}
+    ],
+    detailsHeading:'Características informadas por el propietario',
+    fullDetails:[
+      ['Distribución','Sala y cocina a doble altura, dos habitaciones, dos baños, oficina, cuarto útil con claraboya y espacio para chimenea.'],
+      ['Estado','Baños y pisos terminados. Algunos espacios están en obra gris, para terminarlos al gusto del comprador.'],
+      ['Lote','3.400 m² de tierra cercada, con quebrada natural y zona plana.'],
+      ['Servicios','Gas, agua, energía e internet de fibra óptica.'],
+      ['Documentación','El propietario informa escritura al día. El comprador verifica la documentación dentro de su propia debida diligencia.'],
+      ['Permuta','Se estudia recibir apartamento, casa o carro como parte de pago, sujeto a evaluación y aceptación del propietario.'],
+      ['Precio','$850.000.000 COP. Las áreas y condiciones son informadas por el propietario y se reconfirman antes de coordinar una visita.']
+    ],
+    access:'El Carmen de Viboral, en el Oriente Antioqueño. La ubicación exacta y las indicaciones de ingreso se comparten al coordinar una visita.',
+    details:false
+  }),
   guarneCasa: () => propertyPage({
     draft:'DISPONIBLE',
     name:'Casa campestre cerca del Aeropuerto JMC',
@@ -1298,6 +1338,7 @@ const pages = {
 function pageHero(title, text) { return `<section class="page-hero"><div class="container"><h1>${title}</h1><p class="lead">${text}</p></div></section>`; }
 
 function propertyCards() { return [
+  ['casa-campestre-el-carmen-de-viboral.html','Casa campestre en El Carmen de Viboral · $850 millones COP','El Carmen de Viboral · 210 m² · lote de 3.400 m² con quebrada','assets/casa-carmen-viboral/01.webp','Fachada de la casa campestre en El Carmen de Viboral','Disponible · se estudia permuta'],
   ['finca-guatape-vista-piedra.html','Finca con vista a la Piedra en Guatapé · $2.400 millones COP','Guatapé · más de 8.000 m² · 4 habitaciones · amoblada','assets/finca-guatape/01.webp','Deck de la finca con vista a la represa de Guatapé','Disponible'],
   ['finca-productiva-santuario.html','Finca productiva en Santuario · $1.500 millones COP','Santuario · 7 ha · nacimiento propio · granadilla','assets/finca-santuario-el-morro/01.webp','Casa de la finca entre cultivos en Santuario','Disponible'],
   ['lote-vista-embalse-el-penol.html','Lote con vista al embalse en El Peñol · $1.700 millones COP','El Peñol · 10.168 m² · acceso propio al embalse','assets/lote-penol-embalse/01.webp','Vista panorámica al embalse desde el lote en El Peñol','Disponible'],
