@@ -757,6 +757,8 @@ const pages = {
     detailsHeading:'Detalles de la finca',
     fullDetails:[
       ['Área','Aproximadamente 7 hectáreas. Se vende la finca completa; no se vende por partes.'],
+      ['Entorno','Junto a la reserva natural protegida Cerros de San Nicolás, con caminatas hacia el cerro que atraen visitantes de lejos. El Carmen de Viboral es un pueblo con mucha cultura e historia, conocido por su tradición de fábricas de loza y de madera.'],
+      ['Agua todo el año','Según el propietario, mientras otras veredas de El Carmen han tenido cortes de agua en épocas de sequía, esta propiedad mantiene el agua constante por su cercanía a la reserva, y el acueducto del sector es de los mejores del municipio.'],
       ['Vía de acceso','Según el propietario, la vía principal está pavimentada y queda a 2 minutos de la casa. Desde la vía principal hasta el lote hay un tramo corto destapado, con placa huella y algunas subidas; el propietario lo recorre todo el año en una camioneta tipo SUV.'],
       ['Agua','Nacimiento de agua propio y una quebrada dentro de la finca.'],
       ['Cultivo','Granadilla en producción, que se entrega con la finca.'],
