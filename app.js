@@ -757,6 +757,7 @@ const pages = {
     detailsHeading:'Detalles de la finca',
     fullDetails:[
       ['Área','Aproximadamente 7 hectáreas. Se vende la finca completa; no se vende por partes.'],
+      ['Vía de acceso','Según el propietario, la vía principal está pavimentada y queda a 2 minutos de la casa. Desde la vía principal hasta el lote hay un tramo corto destapado, con placa huella y algunas subidas; el propietario lo recorre todo el año en una camioneta tipo SUV.'],
       ['Agua','Nacimiento de agua propio y una quebrada dentro de la finca.'],
       ['Cultivo','Granadilla en producción, que se entrega con la finca.'],
       ['Construcción','Casa campesina tradicional con corredor y servicio de luz.'],
@@ -1227,7 +1228,7 @@ const pages = {
       ['Permuta','Se estudia recibir como parte de pago un apartamento, casa, casa finca, finca o lote de menor valor, solo 100 % legalizado (no proindivisos), sujeto a evaluación y aceptación del propietario.'],
       ['Precio','$850.000.000 COP. Las áreas y condiciones son informadas por el propietario y se reconfirman antes de coordinar una visita.']
     ],
-    access:'El Carmen de Viboral, en el Oriente Antioqueño. La ubicación exacta y las indicaciones de ingreso se comparten al coordinar una visita.',
+    access:'Vereda cercana al casco urbano de El Carmen de Viboral, en el Oriente Antioqueño: unos 7 minutos al parque principal, 4 minutos a tiendas y supermercado, y unos 40 minutos a Rionegro, según el propietario. La ubicación exacta y las indicaciones de ingreso se comparten al coordinar una visita.',
     details:false
   }),
   guarneCasa: () => propertyPage({
