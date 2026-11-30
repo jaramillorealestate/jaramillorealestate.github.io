@@ -1228,7 +1228,7 @@ const pages = {
       ['Permuta','Se estudia recibir como parte de pago un apartamento, casa, casa finca, finca o lote de menor valor, solo 100 % legalizado (no proindivisos), sujeto a evaluación y aceptación del propietario.'],
       ['Precio','$850.000.000 COP. Las áreas y condiciones son informadas por el propietario y se reconfirman antes de coordinar una visita.']
     ],
-    access:'Vereda cercana al casco urbano de El Carmen de Viboral, en el Oriente Antioqueño: unos 7 minutos al parque principal, 4 minutos a tiendas y supermercado, y unos 40 minutos a Rionegro, según el propietario. La ubicación exacta y las indicaciones de ingreso se comparten al coordinar una visita.',
+    access:'Vereda cercana al casco urbano de El Carmen de Viboral, en el Oriente Antioqueño: unos 7 minutos al parque principal, 4 minutos a tiendas y supermercado, unos 40 minutos a Rionegro y unos 43 minutos a Llano Grande, según el propietario. La ubicación exacta y las indicaciones de ingreso se comparten al coordinar una visita.',
     details:false
   }),
   guarneCasa: () => propertyPage({
