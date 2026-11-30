@@ -7,24 +7,15 @@ const GOOGLE_FORM_EMBED_URL = 'https://docs.google.com/forms/d/e/1FAIpQLScxL5sl4
 // Privacy rule: never publish parcelación names in client-facing website copy.
 const GUARNE_CASA_HERO = 'assets/guarne-casa-gallery/01B_Casa_Guarne_Hero_16x9.jpg';
 const GUARNE_CASA_PHOTOS = [
-  ['01_Casa_Guarne_Hero_4x3.jpg', 'Fachada principal de la casa campestre en Guarne', 'Fachada principal'],
-  ['02_Casa_Guarne_Exterior.jpg', 'Vista exterior lateral de la casa campestre', 'Exterior'],
-  ['04_Casa_Guarne_Garden_Side.jpg', 'Costado de la casa junto a la zona verde', 'Exterior y zona verde'],
-  ['05_Casa_Guarne_Garden_View.jpg', 'Casa vista desde el jardín', 'Vista desde el jardín'],
-  ['06_Casa_Guarne_Landscaped_Exterior.jpg', 'Fachada rodeada de árboles y jardines', 'Jardines y fachada'],
-  ['07_Casa_Guarne_Lawn.jpg', 'Zona verde principal de la propiedad', 'Zona verde'],
-  ['08_Casa_Guarne_Flower_Garden.jpg', 'Jardín de flores con paisaje montañoso', 'Jardín y entorno'],
-  ['09_Casa_Guarne_Garden_Seating.jpg', 'Jardín con bancas y espacio exterior', 'Jardín social'],
-  ['10_Casa_Guarne_Garden_Path.jpg', 'Sendero entre los jardines de la propiedad', 'Sendero de jardín'],
-  ['11_Casa_Guarne_Terrace.jpg', 'Terraza amplia con vista al entorno', 'Terraza'],
-  ['12_Casa_Guarne_Mountain_View.jpg', 'Vista hacia las montañas desde la casa', 'Vista a las montañas'],
-  ['13_Casa_Guarne_Covered_Parking.jpg', 'Parqueadero cubierto y acceso', 'Parqueadero cubierto'],
-  ['14_Casa_Guarne_Living_Dining.jpg', 'Sala y comedor conectados con el deck', 'Sala y comedor'],
-  ['15_Casa_Guarne_Living_Deck.jpg', 'Sala principal con ventanales hacia el deck', 'Sala y deck'],
-  ['16_Casa_Guarne_Open_Plan.jpg', 'Área social abierta con sala, comedor y cocina', 'Área social abierta'],
-  ['17_Casa_Guarne_Open_Plan_Alternate.jpg', 'Vista alternativa del área social integrada', 'Área social integrada'],
-  ['18_Casa_Guarne_Kitchen.jpg', 'Cocina abierta con isla', 'Cocina'],
-  ['19_Casa_Guarne_Bedroom.jpg', 'Alcoba con buena iluminación natural', 'Alcoba']
+  ['01_Casa_Guarne_Fachada.jpg', 'Fachada principal de la casa campestre en Guarne con acceso en gravilla y jardines', 'Fachada principal'],
+  ['02_Casa_Guarne_Sala_Deck.jpg', 'Sala principal con ventanales de piso a techo hacia el deck', 'Sala y deck'],
+  ['03_Casa_Guarne_Area_Social.jpg', 'Área social abierta con sala, cocina y salida al deck', 'Área social abierta'],
+  ['05_Casa_Guarne_Cocina.jpg', 'Cocina abierta con isla y campana central', 'Cocina con isla'],
+  ['08_Casa_Guarne_Comedor.jpg', 'Comedor integrado con la sala y la escalera', 'Comedor'],
+  ['06_Casa_Guarne_Alcoba.jpg', 'Alcoba amplia con buena iluminación natural', 'Alcoba'],
+  ['07_Casa_Guarne_Terraza.jpg', 'Terraza amplia con baranda y vista a la zona verde', 'Terraza'],
+  ['09_Casa_Guarne_Vista_Montanas.jpg', 'Vista a las montañas desde el balcón', 'Vista a las montañas'],
+  ['04_Casa_Guarne_Sendero_Jardin.jpg', 'Sendero en piedra entre los jardines de la propiedad', 'Sendero de jardín']
 ].map(([file, alt, caption]) => ({ src: `assets/guarne-casa-gallery/${file}`, alt, caption }));
 const ESTRELLA_HERO = 'https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9ncl9jYXNhX2NhbXBlc3RyZV9lbl9wYXJjZWxhY2lvbl8xNzM2OTgwOTc2LTMyXzI0NDIuanBlZyIsImVkaXRzIjp7Im5vcm1hbGlzZSI6dHJ1ZSwicm90YXRlIjowLCJyZXNpemUiOnsid2lkdGgiOjk3OSwiaGVpZ2h0Ijo3NDMsImZpdCI6ImNvbnRhaW4iLCJiYWNrZ3JvdW5kIjp7InIiOjI1NSwiZyI6MjU1LCJiIjoyNTUsImFscGhhIjoxfX19fQ==';
 const ESTRELLA_PHOTOS = [
@@ -1264,8 +1255,7 @@ const pages = {
       ['Posibilidad de permuta','La propietaria consideraría como parte de pago un apartamento de hasta $700.000.000 COP, o dos apartamentos de características similares por un valor conjunto de hasta $1.400.000.000 COP. Sectores de interés: Ciudad del Río, Santa María de los Ángeles, Las Transversales, El Poblado, El Tesoro y Envigado. La valoración de los inmuebles, el saldo a pagar y cualquier propuesta concreta están sujetos a evaluación y aceptación expresa de la propietaria.']
     ],
     access:'Vereda La Mosquita, Guarne. La propietaria reporta un tiempo aproximado de cinco minutos hasta el Aeropuerto JMC. La dirección exacta, el nombre de la parcelación y las indicaciones de ingreso se comparten únicamente al coordinar una visita.',
-    // TEMP 11/28: gallery files were never uploaded (404). Restore GUARNE_CASA_PHOTOS once assets/guarne-casa-gallery/01_–19_ are added.
-    gallery:[{src:GUARNE_CASA_HERO, alt:'Fachada principal de la casa campestre en Guarne', caption:'Fachada principal'}],
+    gallery:GUARNE_CASA_PHOTOS,
     details:false
   }),
   romeral: () => propertyPage({
