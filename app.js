@@ -759,7 +759,8 @@ const pages = {
       ['Área','Aproximadamente 7 hectáreas. Se vende la finca completa; no se vende por partes.'],
       ['Entorno','Junto a la reserva natural protegida Cerros de San Nicolás, con caminatas hacia el cerro que atraen visitantes de lejos. El Carmen de Viboral es un pueblo con mucha cultura e historia, conocido por su tradición de fábricas de loza y de madera.'],
       ['Agua todo el año','Según el propietario, mientras otras veredas de El Carmen han tenido cortes de agua en épocas de sequía, esta propiedad mantiene el agua constante por su cercanía a la reserva, y el acueducto del sector es de los mejores del municipio.'],
-      ['Vía de acceso','Según el propietario, la vía principal está pavimentada y queda a 2 minutos de la casa. Desde la vía principal hasta el lote hay un tramo corto destapado, con placa huella y algunas subidas; el propietario lo recorre todo el año en una camioneta tipo SUV.'],
+      ['Vía de acceso','Según el propietario, la vía principal está pavimentada y queda a 2 minutos de la casa. Desde la vía principal hasta el lote hay un tramo corto destapado, con placa huella y algunas subidas; el propietario lo recorre todo el año en una camioneta tipo SUV. La entrada a la propiedad, con portón, está en concreto reforzado, así que los carros entran y salen sin problema.'],
+      ['Parqueadero','Espacio para 7 u 8 carros dentro de la propiedad (el propietario ha recibido 7 en una reunión). Hoy hay un techo temporal y los diseños contemplan un parqueadero cubierto en hierro para 3 carros.'],
       ['Agua','Nacimiento de agua propio y una quebrada dentro de la finca.'],
       ['Cultivo','Granadilla en producción, que se entrega con la finca.'],
       ['Construcción','Casa campesina tradicional con corredor y servicio de luz.'],
@@ -1216,7 +1217,8 @@ const pages = {
       {src:'assets/casa-carmen-viboral/07.webp', alt:'Pasillo interior con ventana', caption:'Pasillo'},
       {src:'assets/casa-carmen-viboral/08.webp', alt:'Esquina exterior con vigas', caption:'Detalle de vigas'},
       {src:'assets/casa-carmen-viboral/09.webp', alt:'Sendero de grava junto a la casa', caption:'Sendero de grava'},
-      {src:'assets/casa-carmen-viboral/10.webp', alt:'Lote cercado con vegetación', caption:'Parte del lote de 3.400 m²'}
+      {src:'assets/casa-carmen-viboral/10.webp', alt:'Lote cercado con vegetación', caption:'Parte del lote de 3.400 m²'},
+      {src:'assets/casa-carmen-viboral/11.webp', alt:'Portón y entrada en concreto de la propiedad', caption:'Entrada con portón, en concreto'}
     ],
     detailsHeading:'Características informadas por el propietario',
     fullDetails:[
