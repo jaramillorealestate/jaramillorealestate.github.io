@@ -1221,7 +1221,8 @@ const pages = {
       ['Construcción','Casa de aproximadamente 2 años, a doble altura.'],
       ['Estado','Baños y pisos terminados. Algunos espacios están en obra gris, para terminarlos al gusto del comprador.'],
       ['Lote','3.400 m² de tierra totalmente cercada (apta para mascotas), que linda con una quebrada natural, con zona plana lista para aprovechar.'],
-      ['Servicios','Gas de red, agua, energía e internet de fibra óptica.'],
+      ['Agua','Dos fuentes de agua, según el propietario: el agua natural de la quebrada que nace en la reserva protegida DRMI Cerros de San Nicolás (sin costo, tomada de un tanque comunitario más arriba) y el agua del acueducto, tratada y potable. La quebrada es el lindero del lote.'],
+      ['Servicios','Gas de red, agua de acueducto, energía e internet de fibra óptica.'],
       ['Documentación','El propietario informa escritura al 100 %, licencias ante Planeación, estudio de suelos y topografía. El comprador verifica la documentación dentro de su propia debida diligencia.'],
       ['Permuta','Se estudia recibir como parte de pago un apartamento, casa, casa finca, finca o lote de menor valor, solo 100 % legalizado (no proindivisos), sujeto a evaluación y aceptación del propietario.'],
       ['Precio','$850.000.000 COP. Las áreas y condiciones son informadas por el propietario y se reconfirman antes de coordinar una visita.']
