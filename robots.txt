@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /media/
+Disallow: /tools/
 
 Sitemap: https://jaramillorealestate.github.io/sitemap.xml
