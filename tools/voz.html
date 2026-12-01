@@ -29,15 +29,20 @@ small{color:#6B6A5E}
 import { pipeline, env } from "https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.5.1";
 env.allowLocalModels = false;
 const $s = document.getElementById("status"), $o = document.getElementById("out");
-const MODEL = new URLSearchParams(location.search).get("model") || "onnx-community/whisper-small";
-let asr = null;
+const Q = new URLSearchParams(location.search);
+const MODEL = Q.get("model") || "onnx-community/whisper-small";
+const DEVICE = Q.get("device") || (navigator.gpu ? "webgpu" : "wasm");
+// WebGPU: fp32 encoder + q4 decoder (q8 on WebGPU hangs). WASM/CPU: q8.
+const DTYPE = { webgpu: { encoder_model: "fp32", decoder_model_merged: "q4" }, wasm: "q8" };
+let asr = null, device = DEVICE;
 function setStatus(t){ $s.textContent = t; }
+const progress = p => { if (p.status === "progress" && p.total) setStatus(`Descargando el modelo (solo la primera vez): ${Math.round(p.loaded / p.total * 100)}%`); };
+async function make(dev){ return pipeline("automatic-speech-recognition", MODEL, { dtype: DTYPE[dev], device: dev, progress_callback: progress }); }
 async function load(){
-  const opts = { dtype: "q8", progress_callback: p => { if (p.status === "progress" && p.total) setStatus(`Descargando el modelo (solo la primera vez): ${Math.round(p.loaded / p.total * 100)}%`); } };
-  try { asr = await pipeline("automatic-speech-recognition", MODEL, { ...opts, device: "webgpu" }); }
-  catch (e) { asr = await pipeline("automatic-speech-recognition", MODEL, { ...opts, device: "wasm" }); }
-  setStatus("Listo. Esperando un audio.");
-  window.JRE_READY = true;
+  try { asr = await make(device); }
+  catch (e) { if (device === "wasm") throw e; device = "wasm"; asr = await make("wasm"); }
+  setStatus(`Listo (${device}). Esperando un audio.`);
+  window.JRE_READY = true; window.JRE_DEVICE = device;
   if (window.opener) try { window.opener.postMessage({ type: "jre-ready" }, "*"); } catch (e) {}
 }
 const ready = load().catch(e => { setStatus("Error cargando el modelo: " + e.message); window.JRE_ERROR = e.message; });
@@ -55,7 +60,9 @@ async function transcribe(buf, id, lang){
   $o.dataset.state = "working"; $o.dataset.id = id || ""; $o.textContent = "";
   setStatus("Transcribiendo…");
   const { pcm, secs } = await toPCM16k(buf);
-  const res = await asr(pcm, { language: lang || "spanish", task: "transcribe", chunk_length_s: 30, stride_length_s: 5 });
+  const t0 = performance.now();
+  const res = await asr(pcm, { language: lang || "spanish", task: "transcribe", chunk_length_s: 30, stride_length_s: 5, max_new_tokens: 220, no_repeat_ngram_size: 4 });
+  window.JRE_MS = Math.round(performance.now() - t0);
   const text = (res.text || "").trim();
   $o.textContent = text; $o.dataset.state = "done"; $o.dataset.secs = secs.toFixed(1);
   setStatus(`Listo (${secs.toFixed(0)} s de audio).`);
