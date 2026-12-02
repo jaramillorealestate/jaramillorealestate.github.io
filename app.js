@@ -1267,12 +1267,12 @@ const pages = {
   }),
   romeral: () => propertyPage({
     draft:'DISPONIBLE',
-    name:'Finca en la vereda El Romeral',
-    location:'Guarne, Antioquia · vereda El Romeral',
+    name:'Finca con casa y apartamento independiente en Guarne',
+    location:'Guarne, Antioquia',
     price:'$1.300.000.000 COP',
     usd:'La equivalencia en USD se calculará con la tasa vigente el día de la consulta.',
     heroImage:'assets/romeral/01-main-house-fountain.jpg',
-    heroAlt:'Casa principal, fuente y jardines de la finca en la vereda El Romeral',
+    heroAlt:'Casa principal, fuente y jardines de la finca en Guarne',
     ownerAuthorized:true,
     story:'Una finca pensada para vivir y recibir familia, con casa principal, apartamento independiente y varios espacios sociales exteriores. Su ubicación permite mantenerse cerca de Guarne y del aeropuerto sin perder el ambiente rural.',
     facts:['1.762,43 m² / 18.971 ft²','433,01 m² / 4.661 ft²','5 en total','4 en total','Hasta 5','25 min aprox.'],
@@ -1314,7 +1314,7 @@ const pages = {
   lotes: () => propertyPage({
     draft:'BORRADOR · RECONFIRMAR DISPONIBILIDAD Y CONDICIONES',
     name:'Dos lotes en El Romeral',
-    location:'Guarne, Antioquia · vereda El Romeral',
+    location:'Guarne, Antioquia',
     price:'Lote alto $250.000.000 COP · lote bajo $280.000.000 COP',
     usd:'Conversión aproximada a USD pendiente de tasa y fecha de publicación.',
     story:'Dos lotes contiguos para quien quiere crear un proyecto propio cerca de Guarne. Pueden contemplarse juntos o por separado, sujeto a disponibilidad y a la debida diligencia del comprador.',
@@ -1350,7 +1350,7 @@ function propertyCards() { return [
   ['hotel-campestre-guarne.html','Hotel campestre en Guarne · $6.600 millones COP','Guarne · 13.026 m² · 6 cabañas','assets/hotel-campestre-guarne/aerial-edited.jpg','Vista aérea del Hotel campestre en Guarne','Disponible'],
   ['duplex-sabaneta.html','Dúplex en Aves María · $860 millones COP','Sabaneta · 114 m² · 3 habitaciones','assets/sabaneta/kitchen-horizontal-card.jpg','Cocina reformada del dúplex en Sabaneta','Disponible'],
   ['finca-bonilla.html','Finca Bonilla','Vereda Bonilla · El Peñol','assets/bonilla/hero-exterior.jpg','Vista exterior de Finca Bonilla','Disponible'],
-  ['finca-el-romeral.html','Finca en la vereda El Romeral','Guarne · Antioquia','assets/romeral/01-main-house-fountain.jpg','Casa principal, fuente y jardines de la finca en El Romeral','Disponible'],
+  ['finca-casa-apartamento-guarne.html','Finca con casa y apartamento independiente en Guarne','Guarne · Antioquia','assets/romeral/01-main-house-fountain.jpg','Casa principal, fuente y jardines de la finca en Guarne','Disponible'],
   ['casa-campestre-la-estrella.html','Casa campestre La Estrella','La Estrella · Antioquia',ESTRELLA_HERO,'Fachada y terraza de la casa campestre en La Estrella','Disponible'],
   ['casa-campestre-guarne.html','Casa campestre cerca del Aeropuerto JMC','Guarne · Antioquia',GUARNE_CASA_HERO,'Fachada principal de la casa campestre en Guarne','Disponible']
 ].map(([url,name,place,image,alt,status]) => `<a class="property-card" href="${url}">${image ? `<div class="card-media property-image"><img src="${image}" alt="${alt}" loading="lazy"></div>` : `<div class="card-media photo-placeholder"><span>${name}<br>${place}</span></div>`}<div class="card-copy"><div class="meta">${status} · ${place}</div><h3>${name}</h3><span class="link-arrow">Ver página →</span></div></a>`).join(''); }
@@ -1413,10 +1413,33 @@ const toggle = document.querySelector('.nav-toggle');
 const links = document.querySelector('.nav-links');
 toggle?.addEventListener('click', () => { const open = links.classList.toggle('open'); toggle.setAttribute('aria-expanded', String(open)); toggle.textContent = open ? '×' : '☰'; });
 
+// Origen de la visita (UTM): se guarda durante la sesión, se añade a los eventos del Pixel
+// y a los mensajes de WhatsApp como una referencia corta, p. ej. "Ref: ig-dm-guarne".
+const JRE_REF = (function(){
+  const keys=['utm_source','utm_medium','utm_campaign','utm_content'];
+  let params={};
+  try { const q=new URLSearchParams(location.search); keys.forEach(k=>{ const v=q.get(k); if(v) params[k]=v.slice(0,60); }); } catch(e) {}
+  try {
+    if(Object.keys(params).length) sessionStorage.setItem('jre_ref', JSON.stringify(params));
+    else params = JSON.parse(sessionStorage.getItem('jre_ref')||'{}') || {};
+  } catch(e) {}
+  const short={instagram:'ig',facebook:'fb',tiktok:'tt',whatsapp:'wa'};
+  const parts=[short[params.utm_source]||params.utm_source, params.utm_medium, params.utm_campaign, params.utm_content].filter(Boolean);
+  const code=parts.join('-').toLowerCase().replace(/[^a-z0-9áéíóúñ_-]/g,'');
+  return {params, code};
+})();
+(function(){
+  if(!JRE_REF.code) return;
+  document.querySelectorAll('a[href*="wa.me"]').forEach(a=>{
+    try { const u=new URL(a.href); const t=u.searchParams.get('text')||''; if(t.includes('Ref: ')) return;
+      a.href=`${u.origin}${u.pathname}?text=${encodeURIComponent(`${t}\n\nRef: ${JRE_REF.code}`)}`; } catch(e) {}
+  });
+})();
+
 // Meta Pixel events
 (function(){ if(!window.fbq) return; const p=document.body.dataset.page||'home'; const prop=document.querySelector('.property-hero h1');
- if(prop) fbq('track','ViewContent',{content_name:prop.textContent.trim(),content_category:'Propiedad',content_ids:[p]});
+ if(prop) fbq('track','ViewContent',Object.assign({content_name:prop.textContent.trim(),content_category:'Propiedad',content_ids:[p]},JRE_REF.params));
  document.addEventListener('click',e=>{const a=e.target.closest('a'); if(!a) return; const h=a.href||'';
-  if(h.includes('wa.me')) fbq('track','Contact',{content_name:prop?prop.textContent.trim():p,method:'WhatsApp'});
+  if(h.includes('wa.me')) fbq('track','Contact',Object.assign({content_name:prop?prop.textContent.trim():p,method:'WhatsApp'},JRE_REF.params));
   else if(h.includes('docs.google.com/forms')) fbq('track','Lead',{content_name:prop?prop.textContent.trim():p,method:'Formulario'});
  });})();
