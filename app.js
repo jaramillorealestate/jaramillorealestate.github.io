@@ -1315,7 +1315,7 @@ const pages = {
     draft:'BORRADOR · RECONFIRMAR DISPONIBILIDAD Y CONDICIONES',
     name:'Dos lotes en El Romeral',
     location:'Guarne, Antioquia · vereda El Romeral',
-    price:'$250.000.000 COP cada uno · $500.000.000 COP ambos',
+    price:'Lote alto $250.000.000 COP · lote bajo $280.000.000 COP',
     usd:'Conversión aproximada a USD pendiente de tasa y fecha de publicación.',
     story:'Dos lotes contiguos para quien quiere crear un proyecto propio cerca de Guarne. Pueden contemplarse juntos o por separado, sujeto a disponibilidad y a la debida diligencia del comprador.',
     facts:['1.800 m² / 19.375 ft²','1.800 m² / 19.375 ft²','3.600 m² / 38.750 ft²','10 min aprox.','45 min aprox.','Proindiviso'],
@@ -1325,7 +1325,7 @@ const pages = {
       ['Lote bajo','Se reporta con permiso y disponibilidad de acueducto. Solicitar documentos y condiciones actualizadas antes de avanzar.'],
       ['Lote alto','El permiso se reporta pendiente. No presentar como lote listo para construir hasta contar con soporte actualizado.'],
       ['Forma de propiedad','Se ha informado una condición proindiviso. Michelle comunica esta información; el comprador debe realizar su propia debida diligencia legal, financiera y técnica.'],
-      ['Precio y compra','Precio reportado de $250 millones COP por lote o $500 millones COP por ambos. Reconfirmar disponibilidad y condiciones de separación antes de publicar.']
+      ['Precio y compra','Precio reportado: lote alto $250 millones COP y lote bajo $280 millones COP (se venden juntos o por separado). Reconfirmar disponibilidad y condiciones de separación antes de publicar.']
     ],
     access:'Aproximadamente 10 minutos de Guarne y 45 minutos de Envigado, según la información recibida. Confirmar ruta, estado de la vía y tiempos antes de publicar.',
     details:true
