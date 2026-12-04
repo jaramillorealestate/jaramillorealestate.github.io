@@ -688,6 +688,8 @@ const pages = {
       ['Parqueadero y cuarto útil','Un parqueadero y cuarto útil.'],
       ['Edificio','Estrato 5. Piso 11 con ascensor, construido en 2020. Administración: $335.268 COP al mes.'],
       ['Zonas comunes','Piscina, gimnasio, jacuzzi, sauna, turco, cancha de squash, canchas de fútbol y baloncesto, ludoteca, zona infantil, salón social, lago y zonas verdes. Unidad cerrada con portería, vigilancia y parqueadero de visitantes.'],
+      ['Forma de compra','El apartamento tiene un leasing habitacional con Davivienda. De contado: el comprador paga a Davivienda el saldo del leasing y el resto al propietario; el banco recibe los documentos del comprador y escritura directamente a su nombre, en aproximadamente un mes. Con crédito: la compra debe hacerse con un leasing habitacional de Davivienda.'],
+      ['Para invertir','Está desocupado y listo para entregar. Según el propietario, hoy se arrienda en unos $2.600.000 a $2.700.000 COP al mes (valor estimado, no garantizado).'],
       ['Precio de venta','$535.000.000 COP. Escríbeme para coordinar una visita.']
     ],
     accessHeading:'Rionegro, Oriente Antioqueño',
