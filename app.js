@@ -653,6 +653,47 @@ const pages = {
     hideUses:true,
     details:false
   }),
+  rionegroApto: () => propertyPage({
+    draft:'DISPONIBLE',
+    name:'Apartamento en Rionegro',
+    location:'Rionegro · Oriente Antioqueño, Colombia',
+    price:'$535.000.000 COP',
+    usd:'Precio en pesos colombianos.',
+    heroImage:'assets/apartamento-rionegro/01.webp',
+    heroAlt:'Vista verde desde el balcón del piso 11 · apartamento en Rionegro',
+    storyHeading:'Piso 11 con vista verde, en una unidad cerrada con zonas de club',
+    story:'Un apartamento de 65 m² construido en 2020, en el piso 11, con vista a la quebrada, los potreros y las montañas del Oriente. Tiene sala-comedor, cocina integral abierta con barra, tres alcobas, dos baños (la principal con baño propio), dos balcones, zona de ropas, parqueadero y cuarto útil. La unidad cerrada tiene piscina, gimnasio, jacuzzi, sauna, turco, cancha de squash, canchas deportivas, ludoteca y zonas verdes con lago.',
+    facts:['65 m² / 700 ft²','3','2','1','Piso 11','2020'],
+    labels:['Área del apartamento','Alcobas','Baños','Parqueadero','Altura','Año de construcción'],
+    hideRecorrido:true,
+    gallery:[
+      {src:'assets/apartamento-rionegro/01.webp', alt:'Vista verde desde el balcón del piso 11 · Rionegro', caption:'Vista desde el balcón del piso 11'},
+      {src:'assets/apartamento-rionegro/03.webp', alt:'Cocina integral abierta con ventanal hacia la vista · Rionegro', caption:'Cocina abierta con ventanal'},
+      {src:'assets/apartamento-rionegro/04.webp', alt:'Sala y cocina con salida al balcón · Rionegro', caption:'Sala con salida al balcón'},
+      {src:'assets/apartamento-rionegro/07.webp', alt:'Sala con ventanal hacia las montañas · Rionegro', caption:'Ventanal hacia las montañas'},
+      {src:'assets/apartamento-rionegro/06.webp', alt:'Cocina integral con barra · Rionegro', caption:'Cocina integral con barra'},
+      {src:'assets/apartamento-rionegro/05.webp', alt:'Alcoba con salida al balcón · Rionegro', caption:'Alcoba con balcón'},
+      {src:'assets/apartamento-rionegro/08.webp', alt:'Alcoba con clóset · Rionegro', caption:'Alcoba con clóset'},
+      {src:'assets/apartamento-rionegro/02.webp', alt:'Vista a las montañas desde el balcón · Rionegro', caption:'Vista a las montañas'},
+      {src:'assets/apartamento-rionegro/09.webp', alt:'Piscina de la unidad · Rionegro', caption:'Piscina'},
+      {src:'assets/apartamento-rionegro/10.webp', alt:'Gimnasio de la unidad · Rionegro', caption:'Gimnasio'},
+      {src:'assets/apartamento-rionegro/11.webp', alt:'Jacuzzi cubierto de la unidad · Rionegro', caption:'Jacuzzi cubierto'},
+      {src:'assets/apartamento-rionegro/12.webp', alt:'Cancha de squash de la unidad · Rionegro', caption:'Cancha de squash'}
+    ],
+    detailsHeading:'Características del apartamento',
+    fullDetails:[
+      ['Distribución','65 m² (700 ft² aprox.): sala-comedor, cocina integral abierta con barra, tres alcobas, dos baños (la principal con baño propio), dos balcones y zona de ropas.'],
+      ['Cocina','Cocina integral tipo americano con barra, horno, campana extractora y calentador.'],
+      ['Parqueadero y cuarto útil','Un parqueadero y cuarto útil.'],
+      ['Edificio','Piso 11 con ascensor, construido en 2020. Administración: $335.268 COP al mes.'],
+      ['Zonas comunes','Piscina, gimnasio, jacuzzi, sauna, turco, cancha de squash, canchas de fútbol y baloncesto, ludoteca, zona infantil, salón social, lago y zonas verdes. Unidad cerrada con portería, vigilancia y parqueadero de visitantes.'],
+      ['Precio de venta','$535.000.000 COP. Escríbeme para coordinar una visita.']
+    ],
+    accessHeading:'Rionegro, Oriente Antioqueño',
+    access:'Sector residencial de Rionegro, cerca de colegios, comercio y vías principales. Unos 30 minutos al aeropuerto José María Córdova y unos 25 minutos a Llanogrande, según Google Maps. La ubicación exacta se comparte al coordinar una visita.',
+    hideUses:true,
+    details:false
+  }),
   lomaBernal: () => propertyPage({
     draft:'DISPONIBLE · NEGOCIABLE',
     name:'Apartamento en Loma de los Bernal',
@@ -1335,6 +1376,7 @@ const pages = {
 function pageHero(title, text) { return `<section class="page-hero"><div class="container"><h1>${title}</h1><p class="lead">${text}</p></div></section>`; }
 
 function propertyCards() { return [
+  ['apartamento-rionegro.html','Apartamento en Rionegro · $535 millones COP','Rionegro · 65 m² · 3 alcobas · 2 baños · piso 11','assets/apartamento-rionegro/01.webp','Vista verde desde el balcón del apartamento en Rionegro','Disponible'],
   ['casa-campestre-el-carmen-de-viboral.html','Casa campestre en El Carmen de Viboral · $850 millones COP','El Carmen de Viboral · 210 m² · lote de 3.400 m² con quebrada','assets/casa-carmen-viboral/01.webp','Fachada de la casa campestre en El Carmen de Viboral','Disponible · se estudia permuta'],
   ['finca-guatape-vista-piedra.html','Finca con vista a la Piedra en Guatapé · $2.400 millones COP','Guatapé · más de 8.000 m² · 4 habitaciones · amoblada','assets/finca-guatape/01.webp','Deck de la finca con vista a la represa de Guatapé','Disponible'],
   ['finca-productiva-santuario.html','Finca productiva en Santuario · $1.500 millones COP','Santuario · 7 ha · nacimiento propio · granadilla','assets/finca-santuario-el-morro/01.webp','Casa de la finca entre cultivos en Santuario','Disponible'],
