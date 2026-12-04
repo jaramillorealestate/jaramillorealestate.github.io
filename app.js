@@ -684,8 +684,9 @@ const pages = {
     fullDetails:[
       ['Distribución','65 m² (700 ft² aprox.): sala-comedor, cocina integral abierta con barra, tres alcobas, dos baños (la principal con baño propio), dos balcones y zona de ropas.'],
       ['Cocina','Cocina integral tipo americano con barra, horno, campana extractora y calentador.'],
+      ['Ventanas','Persianas en todo el apartamento; la alcoba principal tiene panel japonés y blackout motorizado con control.'],
       ['Parqueadero y cuarto útil','Un parqueadero y cuarto útil.'],
-      ['Edificio','Piso 11 con ascensor, construido en 2020. Administración: $335.268 COP al mes.'],
+      ['Edificio','Estrato 5. Piso 11 con ascensor, construido en 2020. Administración: $335.268 COP al mes.'],
       ['Zonas comunes','Piscina, gimnasio, jacuzzi, sauna, turco, cancha de squash, canchas de fútbol y baloncesto, ludoteca, zona infantil, salón social, lago y zonas verdes. Unidad cerrada con portería, vigilancia y parqueadero de visitantes.'],
       ['Precio de venta','$535.000.000 COP. Escríbeme para coordinar una visita.']
     ],
