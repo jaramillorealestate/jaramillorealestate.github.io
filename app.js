@@ -653,6 +653,48 @@ const pages = {
     hideUses:true,
     details:false
   }),
+  hotelSanLuis: () => propertyPage({
+    draft:'DISPONIBLE · NEGOCIABLE',
+    name:'Hotel de cabañas en San Luis',
+    location:'San Luis · autopista Medellín–Bogotá · Antioquia, Colombia',
+    price:'$950.000.000 COP',
+    usd:'Precio negociable, en pesos colombianos (≈ USD 240.000 como referencia). Se vende funcionando y amoblado.',
+    heroImage:'assets/hotel-cabanas-san-luis/01.webp',
+    heroAlt:'Cabaña en guadua con piscina en medio del bosque · hotel de cabañas en San Luis',
+    storyHeading:'Un hotel de cabañas que ya está funcionando, en medio del bosque',
+    story:'Un negocio turístico en operación sobre la autopista Medellín–Bogotá, en San Luis, Oriente Antioqueño. Son 2,5 hectáreas de bosque con unos 150 metros de río, cabañas con jacuzzi o tina y aire acondicionado, una cúpula de vidrio entre los árboles, restaurante bar con terraza y piscina natural. Se entrega amoblado y funcionando: lo recibes y sigue operando desde el primer día.',
+    facts:['2,5 ha / 6,2 acres','Con jacuzzi','150 m','Restaurante bar','Piscina natural','Funcionando'],
+    labels:['Área del terreno','Cabañas','Frente sobre el río','Zona social','Agua','Estado del negocio'],
+    hideRecorrido:true,
+    gallery:[
+      {src:'assets/hotel-cabanas-san-luis/01.webp', alt:'Cabaña en guadua con piscina en el bosque · San Luis', caption:'Cabaña con piscina en el bosque'},
+      {src:'assets/hotel-cabanas-san-luis/02.webp', alt:'Cúpula de vidrio entre los árboles · San Luis', caption:'Cúpula de vidrio entre los árboles'},
+      {src:'assets/hotel-cabanas-san-luis/03.webp', alt:'Habitación dentro de la cúpula de vidrio · San Luis', caption:'Habitación con vista al bosque'},
+      {src:'assets/hotel-cabanas-san-luis/04.webp', alt:'Terraza del restaurante con vista a las montañas · San Luis', caption:'Terraza del restaurante bar'},
+      {src:'assets/hotel-cabanas-san-luis/05.webp', alt:'Sala de una cabaña con ventanales · San Luis', caption:'Sala de cabaña con ventanales'},
+      {src:'assets/hotel-cabanas-san-luis/06.webp', alt:'Jacuzzi dentro de una cabaña · San Luis', caption:'Cabañas con jacuzzi'},
+      {src:'assets/hotel-cabanas-san-luis/07.webp', alt:'Cabaña blanca entre los árboles · San Luis', caption:'Cabaña estilo mediterráneo'},
+      {src:'assets/hotel-cabanas-san-luis/08.webp', alt:'Habitación con terraza hacia el bosque · San Luis', caption:'Habitación con terraza'},
+      {src:'assets/hotel-cabanas-san-luis/09.webp', alt:'Piscina con zona verde · San Luis', caption:'Piscina'},
+      {src:'assets/hotel-cabanas-san-luis/10.webp', alt:'Río con piedras y vegetación · San Luis', caption:'Río dentro del terreno'},
+      {src:'assets/hotel-cabanas-san-luis/11.webp', alt:'Cabaña tipo A en madera · San Luis', caption:'Cabaña tipo A'},
+      {src:'assets/hotel-cabanas-san-luis/13.webp', alt:'Montañas con niebla vistas desde el hotel · San Luis', caption:'Vista a las montañas'}
+    ],
+    detailsHeading:'Características del hotel',
+    fullDetails:[
+      ['Terreno','2,5 hectáreas (6,2 acres aprox.) planas, en medio del bosque, con unos 150 metros de río y 150 metros de frente sobre la autopista Medellín–Bogotá.'],
+      ['Cabañas','Cabañas de distintos estilos (guadua, vidrio, tipo A, mediterránea y una cúpula de vidrio), cada una con jacuzzi o tina y aire acondicionado.'],
+      ['Zonas comunes','Restaurante bar con terraza, piscina natural, senderos en el bosque y acceso al río.'],
+      ['Negocio en operación','Hotel funcionando, con registro de turismo. Se vende amoblado y dotado, listo para seguir operando.'],
+      ['Servicios y acceso','Vía pavimentada hasta la entrada y nacimiento de agua propio.'],
+      ['Precio','$950.000.000 COP, negociable. Escríbeme para recibir más fotos, video y coordinar una visita.'],
+      ['Condiciones generales','Información suministrada por el propietario. El comprador realiza su propia debida diligencia legal y técnica antes de avanzar.']
+    ],
+    accessHeading:'San Luis, Oriente Antioqueño',
+    access:'Sobre la autopista Medellín–Bogotá, pasando Cocorná, en jurisdicción de San Luis. La ubicación exacta se comparte al coordinar una visita.',
+    hideUses:true,
+    details:false
+  }),
   rionegroApto: () => propertyPage({
     draft:'DISPONIBLE',
     name:'Apartamento en Rionegro',
@@ -1379,6 +1421,7 @@ const pages = {
 function pageHero(title, text) { return `<section class="page-hero"><div class="container"><h1>${title}</h1><p class="lead">${text}</p></div></section>`; }
 
 function propertyCards() { return [
+  ['hotel-cabanas-san-luis.html','Hotel de cabañas en San Luis · $950 millones COP','San Luis · 2,5 ha · cabañas con jacuzzi · restaurante bar · río','assets/hotel-cabanas-san-luis/01.webp','Cabaña con piscina en medio del bosque en San Luis','Disponible · funcionando'],
   ['apartamento-rionegro.html','Apartamento en Rionegro · $535 millones COP','Rionegro · 65 m² · 3 alcobas · 2 baños · piso 11','assets/apartamento-rionegro/01.webp','Vista verde desde el balcón del apartamento en Rionegro','Disponible'],
   ['casa-campestre-el-carmen-de-viboral.html','Casa campestre en El Carmen de Viboral · $850 millones COP','El Carmen de Viboral · 210 m² · lote de 3.400 m² con quebrada','assets/casa-carmen-viboral/01.webp','Fachada de la casa campestre en El Carmen de Viboral','Disponible · se estudia permuta'],
   ['finca-guatape-vista-piedra.html','Finca con vista a la Piedra en Guatapé · $2.400 millones COP','Guatapé · más de 8.000 m² · 4 habitaciones · amoblada','assets/finca-guatape/01.webp','Deck de la finca con vista a la represa de Guatapé','Disponible'],
