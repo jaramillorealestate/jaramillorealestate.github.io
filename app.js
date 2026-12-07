@@ -381,8 +381,8 @@ const pages = {
     uses:['Residencia permanente','Casa familiar','Alquileres de corta duración no permitidos'],
     detailsHeading:'Características y condiciones confirmadas',
     fullDetails:[
-      ['Distribución','Cinco alcobas, cuatro baños, estudio, sala de televisión y espacios sociales en un solo nivel.'],
-      ['Cocina y servicio','Cocina de concepto abierto con isla; alcoba de servicio con baño y zona de ropas.'],
+      ['Distribución','Cinco alcobas y cuatro baños en total, estudio, sala de televisión y espacios sociales en un solo nivel.'],
+      ['Cocina y ropas','Cocina de concepto abierto con isla y zona de ropas.'],
       ['Parqueaderos','Capacidad para dos vehículos en parqueadero cubierto y seis vehículos en espacios descubiertos.'],
       ['Año y mejoras','Construida en 2007. Se reportan mejoras posteriores en la cocina, la terraza, los muros exteriores y el parqueadero.'],
       ['Administración y cuotas','Administración actual de $850.000 COP mensuales. Actualmente existen cuotas extraordinarias temporales de aproximadamente $200.000 a $300.000 COP. Estos valores se reconfirman antes de avanzar.'],
@@ -398,7 +398,6 @@ const pages = {
     recorridoHeading:'Conozca la casa en video',
     videos:[{src:'assets/la-estrella/recorrido.mp4', poster:'assets/la-estrella/video-poster.jpg', title:'Casa campestre en La Estrella · $2.250 millones COP'}],
     gallery:ESTRELLA_PHOTOS,
-    virtualStagingNote:'Algunas fotografías incluyen mobiliario añadido digitalmente para ayudar a visualizar el uso del espacio. La arquitectura, distribución y acabados permanentes no fueron modificados.',
     details:false
   }),
   sabaneta500: () => propertyPage({
@@ -410,9 +409,9 @@ const pages = {
   "usd": "Precio de venta en pesos colombianos.",
   "heroImage": "assets/apartamento-sabaneta-500m/01.webp",
   "heroAlt": "Balcón con dos sillas orientadas hacia la vista de las montañas en Sabaneta",
-  "story": "Un balcón para sentarse a disfrutar la vista a las montañas y un apartamento remodelado de 58 m² (624 ft² aprox.) en piso alto. La sala y el comedor se conectan con el balcón, mientras la cocina integral, las dos habitaciones y los dos baños ofrecen una distribución práctica para el día a día. Incluye parqueadero y cuarto útil, dentro de una ciudadela con zonas comunes para descansar, hacer ejercicio y compartir.",
+  "story": "Un balcón para sentarse a disfrutar la vista a las montañas y un apartamento remodelado de 68 m² (732 ft² aprox.) en piso alto. La sala y el comedor se conectan con el balcón, mientras la cocina integral, las dos habitaciones y los dos baños ofrecen una distribución práctica para el día a día. Incluye parqueadero y cuarto útil, dentro de una ciudadela con zonas comunes para descansar, hacer ejercicio y compartir.",
   "facts": [
-    "58 m² / 624 ft²",
+    "68 m² / 732 ft²",
     "2",
     "2",
     "1",
@@ -506,7 +505,7 @@ const pages = {
   "fullDetails": [
     [
       "Distribución",
-      "58 m² (624 ft² aprox.), dos habitaciones, dos baños, sala, comedor, cocina integral y zona de ropas."
+      "68 m² (732 ft² aprox.), dos habitaciones, dos baños, sala, comedor, cocina integral y zona de ropas."
     ],
     [
       "Balcón y vista",
@@ -562,6 +561,7 @@ const pages = {
       ['Vista','Vista panorámica de 180 grados sobre el embalse.'],
       ['Acceso al embalse','Según la propietaria, el lote tiene acceso propio al embalse; no es por un camino de servidumbre.'],
       ['Vía','Vía en placa huella hasta el lote.'],
+      ['Topografía','Según la propietaria, la parte de arriba y la parte de abajo del lote son semiplanas, y la parte central es algo inclinada.'],
       ['Estado','Lote desocupado, listo para vender.'],
       ['Precio','$1.700.000.000 COP, negociable.'],
       ['Condiciones generales','Información suministrada por la propietaria. El comprador realiza su propia debida diligencia legal y técnica antes de avanzar.']
@@ -684,8 +684,8 @@ const pages = {
     fullDetails:[
       ['Terreno','2,5 hectáreas (6,2 acres aprox.) planas, en medio del bosque, con unos 150 metros de río y 150 metros de frente sobre la autopista Medellín–Bogotá.'],
       ['Cabañas','Cabañas de distintos estilos (guadua, vidrio, tipo A, mediterránea y una cúpula de vidrio), cada una con jacuzzi o tina y aire acondicionado.'],
-      ['Zonas comunes','Restaurante bar con terraza, piscina natural, senderos en el bosque y acceso al río.'],
-      ['Negocio en operación','Hotel funcionando, con registro de turismo. Se vende amoblado y dotado, listo para seguir operando.'],
+      ['Zonas comunes','Restaurante bar con terraza, piscina natural, senderos en el bosque y acceso al río. El complejo de cabañas Guaduales tiene además su propia piscina pequeña.'],
+      ['Negocio en operación','Hotel funcionando, con registro de turismo (el comprador verifica su vigencia dentro de su debida diligencia). Se vende amoblado y dotado, listo para seguir operando.'],
       ['Servicios y acceso','Vía pavimentada hasta la entrada y nacimiento de agua propio.'],
       ['Precio','$950.000.000 COP, negociable. Escríbeme para recibir más fotos, video y coordinar una visita.'],
       ['Condiciones generales','Información suministrada por el propietario. El comprador realiza su propia debida diligencia legal y técnica antes de avanzar.']
@@ -843,10 +843,6 @@ const pages = {
     detailsHeading:'Detalles de la finca',
     fullDetails:[
       ['Área','Aproximadamente 7 hectáreas. Se vende la finca completa; no se vende por partes.'],
-      ['Entorno','Junto a la reserva natural protegida Cerros de San Nicolás, con caminatas hacia el cerro que atraen visitantes de lejos. El Carmen de Viboral es un pueblo con mucha cultura e historia, conocido por su tradición de fábricas de loza y de madera.'],
-      ['Agua todo el año','Según el propietario, mientras otras veredas de El Carmen han tenido cortes de agua en épocas de sequía, esta propiedad mantiene el agua constante por su cercanía a la reserva, y el acueducto del sector es de los mejores del municipio.'],
-      ['Vía de acceso','Según el propietario, la vía principal está pavimentada y queda a 2 minutos de la casa. Desde la vía principal hasta el lote hay un tramo corto destapado, con placa huella y algunas subidas; el propietario lo recorre todo el año en una camioneta tipo SUV. La entrada a la propiedad, con portón, está en concreto reforzado, así que los carros entran y salen sin problema.'],
-      ['Parqueadero','Espacio para 7 u 8 carros dentro de la propiedad (el propietario ha recibido 7 en una reunión). Hoy hay un techo temporal y los diseños contemplan un parqueadero cubierto en hierro para 3 carros.'],
       ['Agua','Nacimiento de agua propio y una quebrada dentro de la finca.'],
       ['Cultivo','Granadilla en producción, que se entrega con la finca.'],
       ['Construcción','Casa campesina tradicional con corredor y servicio de luz.'],
@@ -1224,7 +1220,6 @@ const pages = {
       "caption": "Cuarto útil"
     }
   ],
-  "virtualStagingNote": "Algunas fotografías interiores incluyen organización y decoración virtual. El mobiliario, los accesorios y los objetos mostrados no se ofrecen como parte de la venta. Las fotografías de las zonas comunes incluyen el salón social vacío.",
   "details": false,
   "recorridoHeading": "Conozca el dúplex y sus zonas comunes"
 }),
@@ -1274,7 +1269,6 @@ const pages = {
       {src:'assets/poblado-penthouse/21_wood_sauna.jpg', alt:'Sauna interior revestido en madera', caption:'Sauna en madera'},
       {src:'assets/poblado-penthouse/22_additional_office.jpg', alt:'Oficina adicional con techo alto en madera y ventanales', caption:'Oficina adicional'}
     ],
-    virtualStagingNote:'Algunas fotografías fueron organizadas digitalmente para retirar objetos personales y mostrar los espacios despejados. Estas imágenes no representan una reforma ya ejecutada ni alteran la condición informada de la propiedad.',
     hideRecorrido:true,
     details:false
   }),
@@ -1287,7 +1281,7 @@ const pages = {
     heroImage:'assets/casa-carmen-viboral/01.webp',
     heroAlt:'Fachada de la casa campestre en El Carmen de Viboral rodeada de montaña',
     storyHeading:'Techos a doble altura y ventanales al bosque.',
-    story:'Una casa campestre de construcción reciente, de 210 m² aproximados, sobre 3.400 m² de tierra totalmente cercada que linda con una quebrada natural y tiene una zona plana lista para aprovechar, en El Carmen de Viboral. La sala y la cocina a doble altura se abren al bosque con grandes ventanales, y la casa suma dos habitaciones, dos baños, oficina, cuarto útil con claraboya y espacio para chimenea. Tiene baños y pisos terminados y algunos espacios en obra gris, para terminarla a tu gusto.',
+    story:'Una casa campestre de construcción reciente, de 210 m² aproximados, sobre 3.400 m² de tierra totalmente cercada que linda con una quebrada natural y tiene una zona plana lista para aprovechar, en El Carmen de Viboral. La sala y la cocina a doble altura se abren al bosque con grandes ventanales, y la casa suma dos habitaciones, dos baños, oficina, dos cuartos útiles, patio y espacio para chimenea. Tiene baños y pisos terminados y algunos espacios en obra gris, para terminarla a tu gusto.',
     facts:['3.400 m² / 36.597 ft²','210 m² / 2.260 ft²','2 + oficina','2','Fibra óptica','Se estudia'],
     labels:['Lote cercado','Construcción','Habitaciones','Baños','Internet','Permuta'],
     uses:['Residencia permanente','Segunda vivienda','Trabajo remoto','Vida en el campo'],
@@ -1308,11 +1302,15 @@ const pages = {
     ],
     detailsHeading:'Características informadas por el propietario',
     fullDetails:[
-      ['Distribución','Sala y cocina a doble altura, dos habitaciones, dos baños, oficina, cuarto útil con claraboya y espacio para chimenea. Unos 210 m²: 140 m² habitables y 65 m² de plancha.'],
+      ['Distribución','Sala y cocina a doble altura, dos habitaciones, dos baños, oficina, dos cuartos útiles (uno con claraboya), patio y espacio para chimenea. Unos 210 m²: 140 m² habitables y 65 m² de plancha.'],
       ['Construcción','Casa de aproximadamente 2 años, a doble altura.'],
       ['Estado','Baños y pisos terminados. Algunos espacios están en obra gris, para terminarlos al gusto del comprador.'],
       ['Lote','3.400 m² de tierra totalmente cercada (apta para mascotas), que linda con una quebrada natural, con zona plana lista para aprovechar.'],
       ['Agua','Dos fuentes de agua, según el propietario: el agua natural de la quebrada que nace en la reserva protegida DRMI Cerros de San Nicolás (sin costo, tomada de un tanque comunitario más arriba) y el agua del acueducto, tratada y potable. La quebrada es el lindero del lote.'],
+      ['Entorno','Junto a la reserva natural protegida Cerros de San Nicolás, con caminatas hacia el cerro que atraen visitantes de lejos. El Carmen de Viboral es un pueblo con mucha cultura e historia, conocido por su tradición de fábricas de loza y de madera.'],
+      ['Agua todo el año','Según el propietario, mientras otras veredas de El Carmen han tenido cortes de agua en épocas de sequía, esta propiedad mantiene el agua constante por su cercanía a la reserva, y el acueducto del sector es de los mejores del municipio.'],
+      ['Vía de acceso','Según el propietario, la vía principal está pavimentada y queda a 2 minutos de la casa. Desde la vía principal hasta el lote hay un tramo corto destapado, con placa huella y algunas subidas; el propietario lo recorre todo el año en una camioneta tipo SUV. La entrada a la propiedad, con portón, está en concreto reforzado, así que los carros entran y salen sin problema.'],
+      ['Parqueadero','Espacio para 7 u 8 carros dentro de la propiedad (el propietario ha recibido 7 en una reunión). Hoy hay un techo temporal y los diseños contemplan un parqueadero cubierto en hierro para 3 carros.'],
       ['Servicios','Gas de red, agua de acueducto, energía e internet de fibra óptica.'],
       ['Documentación','El propietario informa escritura al 100 %, licencias ante Planeación (incluida la continuación del segundo piso), estudio de suelos, topografía, planos arquitectónicos y pozo certificado, algo poco común en la zona. El comprador verifica la documentación dentro de su propia debida diligencia.'],
       ['Permuta','Se estudia recibir como parte de pago un apartamento, casa, casa finca, finca o lote de menor valor, solo 100 % legalizado (no proindivisos), sujeto a evaluación y aceptación del propietario.'],
@@ -1342,7 +1340,6 @@ const pages = {
       ['Entorno y seguridad','Urbanización privada de baja densidad, con aproximadamente 20 lotes, portería 24 horas y monitoreo por cámaras, según la información suministrada.'],
       ['Energía y condición','Cuenta con paneles solares y se reporta en excelente estado, con pintura y detalles de mantenimiento recientes. Estrato 5.'],
       ['Disponibilidad y visitas','Actualmente ocupada por sus propietarios. Las visitas pueden coordinarse con cita previa.'],
-      ['Administración','Cuota de administración informada: $680.000 COP mensuales. Se reconfirma antes de avanzar en una negociación.'],
       ['Información catastral reportada','La propietaria informa que existe un trámite catastral pendiente de confirmación. Este punto, junto con el impuesto predial y la situación urbanística, deberá ser revisado por el comprador dentro de su propia debida diligencia.'],
       ['Precio','Precio solicitado de $2.300.000.000 COP, negociables. La disponibilidad y las condiciones se reconfirman antes de coordinar una visita.'],
       ['Posibilidad de permuta','La propietaria consideraría como parte de pago un apartamento de hasta $700.000.000 COP, o dos apartamentos de características similares por un valor conjunto de hasta $1.400.000.000 COP. Sectores de interés: Ciudad del Río, Santa María de los Ángeles, Las Transversales, El Poblado, El Tesoro y Envigado. La valoración de los inmuebles, el saldo a pagar y cualquier propuesta concreta están sujetos a evaluación y aceptación expresa de la propietaria.']
@@ -1368,7 +1365,7 @@ const pages = {
     fullDetails:[
       ['Casa principal','163,65 m² / 1.762 ft² aprox. Tres alcobas, dos baños, biblioteca o sala de TV, cocina cerrada y corredores.'],
       ['Apartamento independiente','126,24 m² / 1.359 ft² aprox. Dos alcobas, dos baños y cocina propia.'],
-      ['Zonas sociales','Kiosco con bar, kiosco de BBQ, turco con ducha y baño, fuente y pérgola social.'],
+      ['Zonas sociales','Kiosco con bar, kiosco de BBQ, sauna con ducha y baño, fuente y pérgola social.'],
       ['Servicios y seguridad','Wi‑Fi y sistema de cámaras. Sin cuota de administración reportada. La mayoría del mobiliario podría negociarse por un valor adicional.'],
       ['Opciones de pago','La propietaria contempla una permuta únicamente por un apartamento ubicado en Envigado. No se consideran propiedades en otros municipios. Toda propuesta está sujeta a evaluación y aceptación expresa de la propietaria.']
     ],
@@ -1431,7 +1428,7 @@ function propertyCards() { return [
   ['apartamento-loma-de-los-bernal.html','Apartamento en Loma de los Bernal · $490 millones COP','Medellín · 57 m² · 2 habitaciones · 2 parqueaderos','assets/apartamento-loma-bernal/01.webp','Cocina integral abierta a la sala del apartamento en Loma de los Bernal','Disponible · negociable'],
   ['lotes-santuario.html','Lotes campestres en Santuario · desde $295 millones COP','Santuario · 7 lotes desde 3.928 m²','assets/lotes-santuario/foto-1.webp','Lote campestre con vista a las montañas en Santuario','Disponible'],
   ['local-billares-guarne.html','Local de billares · $750 millones COP','Guarne · 217 m² · a tres cuadras del parque principal','assets/billares-guarne/01-salon.webp','Salón de billares y barra del local en Guarne','Disponible · negociable'],
-  ["apartamento-sabaneta.html", "Apartamento remodelado · $500 millones COP", "Sabaneta · 58 m² · 2 habitaciones · 2 baños", "assets/apartamento-sabaneta-500m/01.webp", "Balcón del apartamento con vista a las montañas en Sabaneta", "Disponible"],
+  ["apartamento-sabaneta.html", "Apartamento remodelado · $500 millones COP", "Sabaneta · 68 m² · 2 habitaciones · 2 baños", "assets/apartamento-sabaneta-500m/01.webp", "Balcón del apartamento con vista a las montañas en Sabaneta", "Disponible"],
   ['lote-copacabana.html','Lote urbano en Copacabana · USD $2,600,000','Copacabana · 8.805 m² · Potencial residencial y comercial','assets/copacabana/photo-1.webp','Terreno abierto del lote urbano en Copacabana','Disponible'],
   ['apartaestudio-el-poblado.html','Apartaestudio amoblado · $710 millones COP','Lalinde · El Poblado · 1 habitación · 2 parqueaderos','assets/apartaestudio-lalinde/02.webp','Sala y cocina abierta del apartaestudio amoblado en El Poblado','Disponible'],
   ['penthouse-el-poblado.html','Penthouse dúplex en El Poblado · $1.790 millones COP','Loma de Los González · Más de 270 m²','assets/poblado-penthouse/01_hero_staircase_city_view.jpg','Penthouse dúplex en El Poblado con escalera interior y vista urbana','Disponible · para reforma total'],
@@ -1469,7 +1466,7 @@ function propertyPage(p) {
     ? `<div class="video-grid">${p.videos.map(video => `<figure class="video-card"><video controls playsinline preload="metadata"${video.poster ? ` poster="${video.poster}"` : ''}><source src="${video.src}" type="video/mp4">Su navegador no puede reproducir este video.</video><figcaption>${video.title}</figcaption></figure>`).join('')}</div>`
     : '<div class="media-placeholder" style="margin-top:32px"><div><strong>Recorrido disponible al solicitar información</strong><span>Escríbame por WhatsApp para conocer la propiedad y coordinar una visita.</span></div></div>';
   const gallerySection = p.gallery?.length
-    ? `<div class="property-gallery">${p.gallery.map(image => `<figure class="gallery-item"><img src="${image.src}" alt="${image.alt}" loading="lazy"><figcaption>${image.caption}</figcaption></figure>`).join('')}</div>${p.virtualStagingNote ? `<p class="small muted" style="margin-top:18px">${p.virtualStagingNote}</p>` : ''}`
+    ? `<div class="property-gallery">${p.gallery.map(image => `<figure class="gallery-item"><img src="${image.src}" alt="${image.alt}" loading="lazy"><figcaption>${image.caption}</figcaption></figure>`).join('')}</div>`
     : '<div class="gallery-grid"><div class="photo-placeholder"><span>Casa principal y jardines</span></div><div class="photo-placeholder"><span>Espacios sociales</span></div><div class="photo-placeholder"><span>Apartamento independiente</span></div></div><p class="small muted" style="margin-top:14px">Solicite por WhatsApp la galería completa y la información para coordinar una visita.</p>';
   return `
   <section class="property-hero">${heroMedia}<div class="hero-details"><span class="draft-badge">${p.draft}</span><p class="eyebrow">Propiedad en Colombia</p><h1>${p.name}</h1><p class="location">${p.location}</p><p class="price">${p.price}</p><p class="small muted">${p.usd}</p><div class="btn-row"><a class="btn" href="${propertyWhatsApp}" target="_blank" rel="noopener">Solicitar información por WhatsApp</a></div></div></section>
