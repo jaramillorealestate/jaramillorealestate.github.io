@@ -788,8 +788,8 @@ const pages = {
     heroImage:'assets/lotes-santuario/foto-1.webp',
     heroAlt:'Lote campestre con pasto y vista a las montañas en Santuario',
     storyHeading:'Tierra con vista a las montañas del Oriente Antioqueño.',
-    story:'Siete lotes campestres en Santuario, en el Oriente Antioqueño, rodeados de montañas, vegetación nativa y aire limpio. Desde 3.928 m² hasta 15.000 m², para una casa de descanso, un proyecto familiar o una inversión en tierra en una de las regiones con mayor crecimiento de Antioquia. El lote 1 incluye casa y bodega.',
-    facts:['7 lotes','Desde 3.928 m²','Desde 0,97 acres','≈ 4,3 ha','Casa y bodega','Desde $295M COP'],
+    story:'Siete lotes campestres en Santuario, en el Oriente Antioqueño, rodeados de montañas, vegetación nativa y aire limpio. Desde 3.928 m² hasta 15.000 m², para una casa de descanso, un proyecto familiar o una inversión en tierra en una de las regiones con mayor crecimiento de Antioquia. El lote 1 incluye casa y dos bodegas.',
+    facts:['7 lotes','Desde 3.928 m²','Desde 0,97 acres','≈ 4,3 ha','Casa y 2 bodegas','Desde $295M COP'],
     labels:['Disponibles','Área por lote','Área en acres','Área total disponible','Incluidas en el lote 1','Precio por lote'],
     recorridoHeading:'Conozca los lotes en video',
     videos:[{src:'assets/lotes-santuario/recorrido.mp4',poster:'assets/lotes-santuario/video-poster.jpg',title:'Recorrido de los lotes campestres en Santuario'}],
@@ -803,7 +803,7 @@ const pages = {
     ],
     detailsHeading:'Lotes disponibles y precios',
     fullDetails:[
-      ['Lote 1 · 15.000 m²','Incluye casa y bodega. $1.350.000.000 COP.'],
+      ['Lote 1 · 15.000 m²','Incluye casa y dos bodegas. $1.350.000.000 COP.'],
       ['Lote 2 · 3.928 m²','$295.000.000 COP.'],
       ['Lote 3 · 5.256 m²','$399.000.000 COP.'],
       ['Lote 4 · 5.929 m²','$440.000.000 COP.'],
@@ -1340,6 +1340,7 @@ const pages = {
       ['Entorno y seguridad','Urbanización privada de baja densidad, con aproximadamente 20 lotes, portería 24 horas y monitoreo por cámaras, según la información suministrada.'],
       ['Energía y condición','Cuenta con paneles solares y se reporta en excelente estado, con pintura y detalles de mantenimiento recientes. Estrato 5.'],
       ['Disponibilidad y visitas','Actualmente ocupada por sus propietarios. Las visitas pueden coordinarse con cita previa.'],
+      ['Administración','Cuota de administración informada: $680.000 COP mensuales. Se reconfirma antes de avanzar en una negociación.'],
       ['Información catastral reportada','La propietaria informa que existe un trámite catastral pendiente de confirmación. Este punto, junto con el impuesto predial y la situación urbanística, deberá ser revisado por el comprador dentro de su propia debida diligencia.'],
       ['Precio','Precio solicitado de $2.300.000.000 COP, negociables. La disponibilidad y las condiciones se reconfirman antes de coordinar una visita.'],
       ['Posibilidad de permuta','La propietaria consideraría como parte de pago un apartamento de hasta $700.000.000 COP, o dos apartamentos de características similares por un valor conjunto de hasta $1.400.000.000 COP. Sectores de interés: Ciudad del Río, Santa María de los Ángeles, Las Transversales, El Poblado, El Tesoro y Envigado. La valoración de los inmuebles, el saldo a pagar y cualquier propuesta concreta están sujetos a evaluación y aceptación expresa de la propietaria.']
