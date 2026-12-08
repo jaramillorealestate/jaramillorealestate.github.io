@@ -654,11 +654,11 @@ const pages = {
     details:false
   }),
   hotelSanLuis: () => propertyPage({
-    draft:'DISPONIBLE · NEGOCIABLE',
+    draft:'NUEVO PRECIO · DE CONTADO',
     name:'Hotel de cabañas en San Luis',
     location:'San Luis · autopista Medellín–Bogotá · Antioquia, Colombia',
-    price:'$950.000.000 COP',
-    usd:'Precio negociable, en pesos colombianos (≈ USD 240.000 como referencia). Se vende funcionando y amoblado.',
+    price:'$800.000.000 COP',
+    usd:'Precio para compra de contado, en pesos colombianos (≈ USD 229.000 como referencia). Se vende funcionando y amoblado.',
     heroImage:'assets/hotel-cabanas-san-luis/01.webp',
     heroAlt:'Cabaña en guadua con piscina en medio del bosque · hotel de cabañas en San Luis',
     storyHeading:'Un hotel de cabañas que ya está funcionando, en medio del bosque',
@@ -687,7 +687,7 @@ const pages = {
       ['Zonas comunes','Restaurante bar con terraza, piscina natural, senderos en el bosque y acceso al río. El complejo de cabañas Guaduales tiene además su propia piscina pequeña.'],
       ['Negocio en operación','Hotel funcionando, con registro de turismo (el comprador verifica su vigencia dentro de su debida diligencia). Se vende amoblado y dotado, listo para seguir operando.'],
       ['Servicios y acceso','Vía pavimentada hasta la entrada y nacimiento de agua propio.'],
-      ['Precio','$950.000.000 COP, negociable. Escríbeme para recibir más fotos, video y coordinar una visita.'],
+      ['Precio','$800.000.000 COP, para compra de contado. Escríbeme para recibir más fotos, video y coordinar una visita.'],
       ['Condiciones generales','Información suministrada por el propietario. El comprador realiza su propia debida diligencia legal y técnica antes de avanzar.']
     ],
     accessHeading:'San Luis, Oriente Antioqueño',
@@ -1419,7 +1419,7 @@ const pages = {
 function pageHero(title, text) { return `<section class="page-hero"><div class="container"><h1>${title}</h1><p class="lead">${text}</p></div></section>`; }
 
 function propertyCards() { return [
-  ['hotel-cabanas-san-luis.html','Hotel de cabañas en San Luis · $950 millones COP','San Luis · 2,5 ha · cabañas con jacuzzi · restaurante bar · río','assets/hotel-cabanas-san-luis/01.webp','Cabaña con piscina en medio del bosque en San Luis','Disponible · funcionando'],
+  ['hotel-cabanas-san-luis.html','Hotel de cabañas en San Luis · $800 millones COP','San Luis · 2,5 ha · cabañas con jacuzzi · restaurante bar · río','assets/hotel-cabanas-san-luis/01.webp','Cabaña con piscina en medio del bosque en San Luis','Nuevo precio · funcionando'],
   ['apartamento-rionegro.html','Apartamento en Rionegro · $535 millones COP','Rionegro · 65 m² · 3 alcobas · 2 baños · piso 11','assets/apartamento-rionegro/01.webp','Vista verde desde el balcón del apartamento en Rionegro','Disponible'],
   ['casa-campestre-el-carmen-de-viboral.html','Casa campestre en El Carmen de Viboral · $850 millones COP','El Carmen de Viboral · 210 m² · lote de 3.400 m² con quebrada','assets/casa-carmen-viboral/01.webp','Fachada de la casa campestre en El Carmen de Viboral','Disponible · se estudia permuta'],
   ['finca-guatape-vista-piedra.html','Finca con vista a la Piedra en Guatapé · $2.400 millones COP','Guatapé · más de 8.000 m² · 4 habitaciones · amoblada','assets/finca-guatape/01.webp','Deck de la finca con vista a la represa de Guatapé','Disponible'],
