@@ -654,7 +654,7 @@ const pages = {
     details:false
   }),
   hotelSanLuis: () => propertyPage({
-    draft:'NUEVO PRECIO · DE CONTADO',
+    draft:'DISPONIBLE · DE CONTADO',
     name:'Hotel de cabañas en San Luis',
     location:'San Luis · autopista Medellín–Bogotá · Antioquia, Colombia',
     price:'$800.000.000 COP',
@@ -1419,7 +1419,7 @@ const pages = {
 function pageHero(title, text) { return `<section class="page-hero"><div class="container"><h1>${title}</h1><p class="lead">${text}</p></div></section>`; }
 
 function propertyCards() { return [
-  ['hotel-cabanas-san-luis.html','Hotel de cabañas en San Luis · $800 millones COP','San Luis · 2,5 ha · cabañas con jacuzzi · restaurante bar · río','assets/hotel-cabanas-san-luis/01.webp','Cabaña con piscina en medio del bosque en San Luis','Nuevo precio · funcionando'],
+  ['hotel-cabanas-san-luis.html','Hotel de cabañas en San Luis · $800 millones COP','San Luis · 2,5 ha · cabañas con jacuzzi · restaurante bar · río','assets/hotel-cabanas-san-luis/01.webp','Cabaña con piscina en medio del bosque en San Luis','Disponible · funcionando'],
   ['apartamento-rionegro.html','Apartamento en Rionegro · $535 millones COP','Rionegro · 65 m² · 3 alcobas · 2 baños · piso 11','assets/apartamento-rionegro/01.webp','Vista verde desde el balcón del apartamento en Rionegro','Disponible'],
   ['casa-campestre-el-carmen-de-viboral.html','Casa campestre en El Carmen de Viboral · $850 millones COP','El Carmen de Viboral · 210 m² · lote de 3.400 m² con quebrada','assets/casa-carmen-viboral/01.webp','Fachada de la casa campestre en El Carmen de Viboral','Disponible · se estudia permuta'],
   ['finca-guatape-vista-piedra.html','Finca con vista a la Piedra en Guatapé · $2.400 millones COP','Guatapé · más de 8.000 m² · 4 habitaciones · amoblada','assets/finca-guatape/01.webp','Deck de la finca con vista a la represa de Guatapé','Disponible'],
