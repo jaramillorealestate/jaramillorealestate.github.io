@@ -1,0 +1,35 @@
+# Jaramillo Real Estate
+
+> Bilingual (English and Spanish) real estate business run by Michelle Jaramillo, a licensed Texas real estate agent with United Real Estate based in Dallas, who also works in Antioquia, Colombia. Main focus: helping buyers who live in the United States or elsewhere abroad buy fincas, country homes (casas campestres), lots and apartments in El Oriente Antioqueño (Guarne, Rionegro, El Peñol, Guatapé, Santuario, El Carmen de Viboral, La Ceja, El Retiro, San Luis) and the Medellín area (Medellín, Envigado, Sabaneta). Family-run: properties in Antioquia are shown in person by her father, Nicolás Jaramillo.
+
+Contact: WhatsApp +1 (704) 488-1409 · Instagram @jaramillorealestate · YouTube @jaramillorealestate · LinkedIn linkedin.com/in/jaramillorealestate
+
+## Main pages
+- [Bilingual real estate agent for El Oriente Antioqueño (English)](https://jaramillorealestate.github.io/buy-property-oriente-antioqueno.html): how buyers abroad work with Michelle, areas covered, FAQ
+- [Home (Spanish)](https://jaramillorealestate.github.io/): Bienes raíces entre Texas y Colombia
+- [Properties in Colombia](https://jaramillorealestate.github.io/propiedades-colombia.html): all available listings
+- [About Michelle](https://jaramillorealestate.github.io/sobre-michelle.html)
+- [Texas real estate](https://jaramillorealestate.github.io/bienes-raices-texas.html)
+- [What our buyers are looking for](https://jaramillorealestate.github.io/propiedades-que-buscamos.html): active buyer searches, for property owners
+- [Contact](https://jaramillorealestate.github.io/contacto.html)
+
+## Properties for sale in Antioquia (current price and details on each page)
+- [Apartaestudio amoblado en El Poblado](https://jaramillorealestate.github.io/apartaestudio-el-poblado.html)
+- [Apartamento en Loma de los Bernal](https://jaramillorealestate.github.io/apartamento-loma-de-los-bernal.html)
+- [Apartamento en Rionegro](https://jaramillorealestate.github.io/apartamento-rionegro.html)
+- [Apartamento remodelado en Sabaneta](https://jaramillorealestate.github.io/apartamento-sabaneta.html)
+- [Casa campestre en El Carmen de Viboral](https://jaramillorealestate.github.io/casa-campestre-el-carmen-de-viboral.html)
+- [Casa campestre cerca del Aeropuerto JMC](https://jaramillorealestate.github.io/casa-campestre-guarne.html)
+- [Casa campestre La Estrella](https://jaramillorealestate.github.io/casa-campestre-la-estrella.html)
+- [Dúplex en Aves María, Sabaneta](https://jaramillorealestate.github.io/duplex-sabaneta.html)
+- [Finca Bonilla](https://jaramillorealestate.github.io/finca-bonilla.html)
+- [Finca con casa y apartamento independiente en Guarne](https://jaramillorealestate.github.io/finca-casa-apartamento-guarne.html)
+- [Finca con vista a la Piedra en Guatapé](https://jaramillorealestate.github.io/finca-guatape-vista-piedra.html)
+- [Finca productiva en Santuario](https://jaramillorealestate.github.io/finca-productiva-santuario.html)
+- [Finca con vista a la Piedra del Peñol](https://jaramillorealestate.github.io/finca-vista-piedra-del-penol.html)
+- [Hotel de cabañas en San Luis](https://jaramillorealestate.github.io/hotel-cabanas-san-luis.html)
+- [Local de billares en Guarne](https://jaramillorealestate.github.io/local-billares-guarne.html)
+- [Lote urbano en venta en Copacabana](https://jaramillorealestate.github.io/lote-copacabana.html)
+- [Lote con vista al embalse en El Peñol](https://jaramillorealestate.github.io/lote-vista-embalse-el-penol.html)
+- [Lotes campestres en Santuario](https://jaramillorealestate.github.io/lotes-santuario.html)
+- [Penthouse dúplex en El Poblado](https://jaramillorealestate.github.io/penthouse-el-poblado.html)
