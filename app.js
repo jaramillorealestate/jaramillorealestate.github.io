@@ -1345,7 +1345,7 @@ const pages = {
     draft:'DISPONIBLE',
     name:'Casa campestre cerca del Aeropuerto JMC',
     location:'Guarne, Antioquia · vereda La Mosquita',
-    price:'$2.300.000.000 COP · negociables',
+    price:'$2.100.000.000 COP · precio especial de diciembre',
     usd:'La equivalencia en USD se calculará con la tasa vigente el día de la consulta.',
     heroImage:GUARNE_CASA_HERO,
     heroAlt:'Fachada principal de la casa campestre en Guarne',
@@ -1364,7 +1364,7 @@ const pages = {
       ['Disponibilidad y visitas','Actualmente ocupada por sus propietarios. Las visitas pueden coordinarse con cita previa.'],
       ['Administración','Cuota de administración informada: $680.000 COP mensuales. Se reconfirma antes de avanzar en una negociación.'],
       ['Información catastral reportada','La propietaria informa que existe un trámite catastral pendiente de confirmación. Este punto, junto con el impuesto predial y la situación urbanística, deberá ser revisado por el comprador dentro de su propia debida diligencia.'],
-      ['Precio','Precio solicitado de $2.300.000.000 COP, negociables. La disponibilidad y las condiciones se reconfirman antes de coordinar una visita.'],
+      ['Precio','Precio especial de diciembre: $2.100.000.000 COP. La disponibilidad y las condiciones se reconfirman antes de coordinar una visita.'],
       ['Posibilidad de permuta','La propietaria consideraría como parte de pago un apartamento de hasta $700.000.000 COP, o dos apartamentos de características similares por un valor conjunto de hasta $1.400.000.000 COP. Sectores de interés: Ciudad del Río, Santa María de los Ángeles, Las Transversales, El Poblado, El Tesoro y Envigado. La valoración de los inmuebles, el saldo a pagar y cualquier propuesta concreta están sujetos a evaluación y aceptación expresa de la propietaria.']
     ],
     access:'Vereda La Mosquita, Guarne. La propietaria reporta un tiempo aproximado de cinco minutos hasta el Aeropuerto JMC. La dirección exacta, el nombre de la parcelación y las indicaciones de ingreso se comparten únicamente al coordinar una visita.',
