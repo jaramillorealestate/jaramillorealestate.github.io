@@ -559,6 +559,45 @@ const pages = {
   "hideUses": true,
   "details": false
 }),
+  loteDoradal: () => propertyPage({
+    draft:'DISPONIBLE · NEGOCIABLE',
+    name:'Lote de 2 hectáreas en Doradal',
+    location:'Doradal (Puerto Triunfo) · Antioquia, Colombia',
+    price:'$1.007.500.000 COP · negociable',
+    usd:'Precio de venta en pesos colombianos, unos $50.000 por m² (≈ USD 240.000 como referencia). El propietario estudia permuta por casa o lote cerca de Medellín.',
+    heroImage:'assets/lote-doradal/01.webp',
+    heroAlt:'Potrero verde con árboles grandes y cerca en el lindero · lote en Doradal',
+    storyHeading:'Dos hectáreas de tierra caliente, a 10 minutos de Hacienda Nápoles.',
+    story:'Un lote de 20.150 m² en Doradal, Antioquia, a unos 5 minutos de la autopista Medellín–Bogotá y 8 minutos del pueblo. Es potrero, cercado en todos sus linderos y con árboles grandes que dan sombra. Tiene acueducto, pozo séptico y la energía a menos de 100 metros, y se llega en cualquier carro todo el año. Ideal para una casa de descanso en clima cálido o una inversión de largo plazo.',
+    facts:['20.150 m²','2 ha','5 min','10 min','Cercado','Acueducto'],
+    labels:['Área del lote · unos 5 acres','Dos hectáreas','A la autopista Medellín–Bogotá','A la entrada de Hacienda Nápoles','En todos los linderos','Pozo séptico · energía a menos de 100 m'],
+    recorridoHeading:'Camine el lote',
+    videos:[{src:'assets/lote-doradal/recorrido.mp4', poster:'assets/lote-doradal/video-poster.jpg', title:'Lote de 2 hectáreas en Doradal · $1.007 millones COP'}],
+    gallery:[
+      {src:'assets/lote-doradal/01.webp', alt:'Potrero verde con árboles grandes y cerca de madera en el lindero', caption:'Lindero con árboles y cerca'},
+      {src:'assets/lote-doradal/02.webp', alt:'Árboles altos al borde del potrero en Doradal', caption:'Árboles grandes en el lindero'},
+      {src:'assets/lote-doradal/03.webp', alt:'Árbol grande que da sombra sobre el pasto del lote', caption:'Sombra natural'},
+      {src:'assets/lote-doradal/04.webp', alt:'Potrero verde con árbol grande y lomas suaves al fondo', caption:'Potrero y lomas suaves'},
+      {src:'assets/lote-doradal/05.webp', alt:'Pasto verde y bosque al fondo bajo cielo nublado · Doradal', caption:'Vista hacia el bosque'},
+      {src:'assets/lote-doradal/06.webp', alt:'Hilera de árboles en el borde del lote en Doradal', caption:'Hilera de árboles'}
+    ],
+    detailsHeading:'Características del lote',
+    fullDetails:[
+      ['Área','20.150 m², unas 2 hectáreas (cerca de 5 acres).'],
+      ['Terreno','Potrero. Según el propietario, terreno plano, sin riesgo de inundación.'],
+      ['Linderos','Cercado en todos sus linderos, con árboles grandes a lo largo del lindero.'],
+      ['Servicios','Acueducto, pozo séptico y señal de celular. La energía está a menos de 100 metros.'],
+      ['Acceso','Se entra en cualquier carro todo el año.'],
+      ['Distancias','Unos 5 minutos a la autopista Medellín–Bogotá, 8 minutos al pueblo de Doradal y 10 minutos a la entrada de Hacienda Nápoles.'],
+      ['Documentos','Según el propietario, tiene escritura y matrícula, sin gravámenes, y el predial está al día.'],
+      ['Precio','$1.007.500.000 COP, negociable. Se vende el lote completo. El propietario estudia permuta por casa o lote cerca de Medellín.'],
+      ['Condiciones generales','Información suministrada por el propietario. El comprador realiza su propia debida diligencia legal y técnica antes de avanzar.']
+    ],
+    accessHeading:'Doradal, Magdalena Medio antioqueño',
+    access:'Zona rural de Doradal (Puerto Triunfo), cerca de la autopista Medellín–Bogotá y de Hacienda Nápoles. La ubicación exacta se comparte al agendar la visita.',
+    hideUses:true,
+    details:false
+  }),
   lotePenolEmbalse: () => propertyPage({
     draft:'DISPONIBLE · NEGOCIABLE',
     name:'Lote con vista al embalse en El Peñol',
@@ -1441,6 +1480,7 @@ const pages = {
 function pageHero(title, text) { return `<section class="page-hero"><div class="container"><h1>${title}</h1><p class="lead">${text}</p></div></section>`; }
 
 function propertyCards() { return [
+  ['lote-doradal.html','Lote de 2 hectáreas en Doradal · $1.007 millones COP','Doradal · 20.150 m² · cercado · a 10 min de Hacienda Nápoles','assets/lote-doradal/01.webp','Potrero verde con árboles grandes en el lote de Doradal','Disponible · negociable'],
   ['hotel-cabanas-san-luis.html','Hotel de cabañas en San Luis · $800 millones COP','San Luis · 2,5 ha · cabañas con jacuzzi · restaurante bar · río','assets/hotel-cabanas-san-luis/01.webp','Cabaña con piscina en medio del bosque en San Luis','Disponible · funcionando'],
   ['apartamento-rionegro.html','Apartamento en Rionegro · $535 millones COP','Rionegro · 65 m² · 3 alcobas · 2 baños · piso 11','assets/apartamento-rionegro/01.webp','Vista verde desde el balcón del apartamento en Rionegro','Disponible'],
   ['casa-campestre-el-carmen-de-viboral.html','Casa campestre en El Carmen de Viboral · $850 millones COP','El Carmen de Viboral · 210 m² · lote de 3.400 m² con quebrada','assets/casa-carmen-viboral/01.webp','Fachada de la casa campestre en El Carmen de Viboral','Disponible · se estudia permuta'],
