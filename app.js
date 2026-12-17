@@ -559,6 +559,45 @@ const pages = {
   "hideUses": true,
   "details": false
 }),
+  fincaSanVicente: () => propertyPage({
+    draft:'DISPONIBLE · NEGOCIABLE',
+    name:'Finca de 2 hectáreas entre Guarne y San Vicente',
+    location:'San Vicente Ferrer, en el límite con Guarne · Oriente Antioqueño, Colombia',
+    price:'$2.200.000.000 COP · negociable',
+    usd:'Precio de venta en pesos colombianos. El propietario escucha propuestas.',
+    heroImage:'assets/finca-san-vicente/08.webp',
+    heroAlt:'Vista aérea de la casa de dos pisos con corredor, jardín y cultivos alrededor',
+    storyHeading:'Casi dos hectáreas en el Oriente, con casa de dos pisos y tierra para cultivar.',
+    story:'Una finca de 19.663 m² en San Vicente Ferrer, en el límite con Guarne, al borde de la carretera. La casa campestre tiene dos pisos y más de 300 m², está encerrada en malla y rodeada de jardín. El lote es amplio y está adecuado para cultivos, con galpones y trojas. Espacio para vivir, recibir a toda la familia y trabajar la tierra, con salida hacia Guarne, Girardota, Barbosa y San Vicente.',
+    facts:['19.663 m²','+300 m²','4 + 1','3 baños','Salón social','Vía'],
+    labels:['Área del lote · casi 2 hectáreas','Casa campestre de dos pisos','Alcobas + cuarto de servicio','Dos en el primer piso, uno en el segundo','Grande, con 2 balcones en el segundo piso','Al borde de la carretera'],
+    hideRecorrido:true,
+    gallery:[
+      {src:'assets/finca-san-vicente/08.webp', alt:'Vista aérea de la casa de dos pisos con techo de teja y jardín', caption:'La casa desde el aire'},
+      {src:'assets/finca-san-vicente/01.webp', alt:'Fachada de la casa campestre con corredor, materas y prado', caption:'Fachada y corredor'},
+      {src:'assets/finca-san-vicente/03.webp', alt:'Prado amplio con árboles y palma frente a la casa', caption:'Jardín y entrada'},
+      {src:'assets/finca-san-vicente/07.webp', alt:'Salón social con techo de madera y mesa de billar', caption:'Salón social'},
+      {src:'assets/finca-san-vicente/06.webp', alt:'Mesa de billar y comedor junto a ventanas con vista verde', caption:'Billar y comedor'},
+      {src:'assets/finca-san-vicente/04.webp', alt:'Alcoba con cama doble y ventanas con postigos de madera', caption:'Alcoba'},
+      {src:'assets/finca-san-vicente/05.webp', alt:'Alcoba con techo de madera, dos camas y mecedora', caption:'Alcoba con techo en madera'},
+      {src:'assets/finca-san-vicente/02.webp', alt:'Baño con lavamanos de sobreponer y ducha con división', caption:'Baño'},
+      {src:'assets/finca-san-vicente/09.webp', alt:'Vista aérea del lote con cultivos, árboles y la vía al lado', caption:'El lote y la vía'}
+    ],
+    detailsHeading:'Características de la finca',
+    fullDetails:[
+      ['Área','Lote de 19.663 m², casi 2 hectáreas. Casa de más de 300 m² construidos.'],
+      ['Primer piso','Cocina tradicional, 2 alcobas, 2 baños, cuarto de servicio o cuarto útil, y sala comedor.'],
+      ['Segundo piso','Salón social grande, 2 alcobas, 1 baño y 2 balcones.'],
+      ['Exteriores','Casa encerrada en malla, jardín amplio, lote adecuado para cultivos, galpones, trojas y parqueadero para 2 carros.'],
+      ['Ubicación','San Vicente Ferrer, en el límite con Guarne, al borde de la carretera, con salida hacia Guarne, Girardota, Barbosa y San Vicente.'],
+      ['Precio','$2.200.000.000 COP, negociable. El propietario escucha propuestas de compradores e inversionistas.'],
+      ['Condiciones generales','Información suministrada por el propietario. El comprador realiza su propia debida diligencia legal y técnica antes de avanzar.']
+    ],
+    accessHeading:'Oriente Antioqueño, entre Guarne y San Vicente',
+    access:'Zona rural de San Vicente Ferrer, en el límite con Guarne. Las visitas en el Oriente las hacemos los martes y miércoles con mi papá, Nicolás Jaramillo. La ubicación exacta se comparte al agendar la visita.',
+    hideUses:true,
+    details:false
+  }),
   loteDoradal: () => propertyPage({
     draft:'DISPONIBLE · NEGOCIABLE',
     name:'Lote de 2 hectáreas en Doradal',
@@ -1480,6 +1519,7 @@ const pages = {
 function pageHero(title, text) { return `<section class="page-hero"><div class="container"><h1>${title}</h1><p class="lead">${text}</p></div></section>`; }
 
 function propertyCards() { return [
+  ['finca-san-vicente-guarne.html','Finca de 2 hectáreas entre Guarne y San Vicente · $2.200 millones COP','Oriente · 19.663 m² · casa de 2 pisos · 4 alcobas · 3 baños','assets/finca-san-vicente/08.webp','Vista aérea de la casa de la finca entre Guarne y San Vicente','Disponible · negociable'],
   ['lote-doradal.html','Lote de 2 hectáreas en Doradal · $1.007 millones COP','Doradal · 20.150 m² · cercado · a 10 min de Hacienda Nápoles','assets/lote-doradal/01.webp','Potrero verde con árboles grandes en el lote de Doradal','Disponible · negociable'],
   ['hotel-cabanas-san-luis.html','Hotel de cabañas en San Luis · $800 millones COP','San Luis · 2,5 ha · cabañas con jacuzzi · restaurante bar · río','assets/hotel-cabanas-san-luis/01.webp','Cabaña con piscina en medio del bosque en San Luis','Disponible · funcionando'],
   ['apartamento-rionegro.html','Apartamento en Rionegro · $535 millones COP','Rionegro · 65 m² · 3 alcobas · 2 baños · piso 11','assets/apartamento-rionegro/01.webp','Vista verde desde el balcón del apartamento en Rionegro','Disponible'],
