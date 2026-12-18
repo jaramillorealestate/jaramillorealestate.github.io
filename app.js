@@ -988,7 +988,7 @@ const pages = {
   "draft": "DISPONIBLE · AMOBLADO",
   "name": "Apartaestudio amoblado en El Poblado",
   "location": "Sector La Linde · El Poblado, Medellín, Antioquia",
-  "price": "$710.000.000 COP",
+  "price": "$697.000.000 COP",
   "usd": "La equivalencia en USD se calcula con la tasa vigente al consultar.",
   "heroImage": "assets/apartaestudio-lalinde/02.webp",
   "heroAlt": "Sala, cocina abierta y balcón · apartaestudio en Lalinde, El Poblado",
@@ -1049,7 +1049,7 @@ const pages = {
     ],
     [
       "Condiciones de venta",
-      "Precio de venta: $710.000.000 COP. Se admiten mascotas."
+      "Precio de venta: $697.000.000 COP. Se admiten mascotas."
     ]
   ],
   "access": "Ubicado en el sector La Linde de El Poblado, Medellín, a pasos de Provenza y cerca de restaurantes, tiendas, parques y transporte público. La dirección exacta y el punto de encuentro se comparten al coordinar la visita.",
@@ -1533,7 +1533,7 @@ function propertyCards() { return [
   ['local-billares-guarne.html','Local de billares · $750 millones COP','Guarne · 217 m² · a tres cuadras del parque principal','assets/billares-guarne/01-salon.webp','Salón de billares y barra del local en Guarne','Disponible · negociable'],
   ["apartamento-sabaneta.html", "Apartamento remodelado · $500 millones COP", "Sabaneta · 68 m² · 2 habitaciones · 2 baños", "assets/apartamento-sabaneta-500m/01.webp", "Balcón del apartamento con vista a las montañas en Sabaneta", "Disponible"],
   ['lote-copacabana.html','Lote urbano en Copacabana · USD $2,600,000','Copacabana · 8.805 m² · Potencial residencial y comercial','assets/copacabana/photo-1.webp','Terreno abierto del lote urbano en Copacabana','Disponible'],
-  ['apartaestudio-el-poblado.html','Apartaestudio amoblado · $710 millones COP','Lalinde · El Poblado · 1 habitación · 2 parqueaderos','assets/apartaestudio-lalinde/02.webp','Sala y cocina abierta del apartaestudio amoblado en El Poblado','Disponible'],
+  ['apartaestudio-el-poblado.html','Apartaestudio amoblado · $697 millones COP','Lalinde · El Poblado · 1 habitación · 2 parqueaderos','assets/apartaestudio-lalinde/02.webp','Sala y cocina abierta del apartaestudio amoblado en El Poblado','Disponible'],
   ['penthouse-el-poblado.html','Penthouse dúplex en El Poblado · $1.790 millones COP','Loma de Los González · Más de 270 m²','assets/poblado-penthouse/01_hero_staircase_city_view.jpg','Penthouse dúplex en El Poblado con escalera interior y vista urbana','Disponible · para reforma total'],
   // PAUSED 12/10/2026 (Michelle): Hotel campestre Guarne (La Escondida) off the site while the owner updates and changes the price. Restore from git history (commit 'Pause hotel Guarne').
   ['duplex-sabaneta.html','Dúplex en Aves María · $860 millones COP','Sabaneta · 114 m² · 3 habitaciones','assets/sabaneta/kitchen-horizontal-card.jpg','Cocina reformada del dúplex en Sabaneta','Disponible'],
