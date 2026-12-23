@@ -798,6 +798,48 @@ const pages = {
     hideUses:true,
     details:false
   }),
+  fincaHotelDoradal: () => propertyPage({
+    draft:'DISPONIBLE',
+    name:'Finca hotel en Doradal',
+    location:'Doradal (Puerto Triunfo) · cerca de Hacienda Nápoles · Antioquia, Colombia',
+    price:'$2.500.000.000 COP',
+    usd:'Precio de venta en pesos colombianos (≈ USD 724.000 como referencia, TRM del 23/12/2026).',
+    heroImage:'assets/finca-hotel-doradal/01.webp',
+    heroAlt:'Piscina con kiosko de palma y mesas exteriores vista desde el techo de la casa · finca hotel en Doradal',
+    storyHeading:'Una finca hotel en tierra caliente, a 1 km de la autopista',
+    story:'Ocho cuadras en Doradal, muy cerca de Hacienda Nápoles y a un kilómetro de la autopista Medellín–Bogotá. Tiene tres casas, piscina con kiosko de palma, corredores amplios con hamacas, habitaciones con aire acondicionado y baño, cocina, comedor y zonas verdes. Además cuenta con corral y báscula, así que sirve tanto para descanso y turismo como para ganado.',
+    facts:['8 cuadras','3 casas','Piscina','Kiosko de palma','Corral y báscula','1 km'],
+    labels:['Área del terreno (≈ 5 ha)','Construcciones','Zona social','Zona social','Uso productivo','De la autopista Medellín–Bogotá'],
+    hideRecorrido:true,
+    gallery:[
+      {src:'assets/finca-hotel-doradal/01.webp', alt:'Piscina con kiosko de palma y mesas exteriores vista desde arriba', caption:'Piscina y kiosko'},
+      {src:'assets/finca-hotel-doradal/02.webp', alt:'Casa principal de dos niveles con corredores y prado', caption:'Casa principal'},
+      {src:'assets/finca-hotel-doradal/03.webp', alt:'Piscina frente a la casa principal bajo cielo azul', caption:'Piscina frente a la casa'},
+      {src:'assets/finca-hotel-doradal/04.webp', alt:'Mesas exteriores de concreto junto al prado', caption:'Mesas exteriores'},
+      {src:'assets/finca-hotel-doradal/05.webp', alt:'Terraza con techo de madera, hamaca y vista al prado', caption:'Terraza con hamaca'},
+      {src:'assets/finca-hotel-doradal/06.webp', alt:'Corredor con techo de madera y mesa de ping pong', caption:'Corredor con ping pong'},
+      {src:'assets/finca-hotel-doradal/07.webp', alt:'Sala con muebles turquesa y escalera de madera', caption:'Sala'},
+      {src:'assets/finca-hotel-doradal/08.webp', alt:'Cocina integral en madera con nevera', caption:'Cocina'},
+      {src:'assets/finca-hotel-doradal/09.webp', alt:'Comedor amplio con ventanas de madera', caption:'Comedor'},
+      {src:'assets/finca-hotel-doradal/10.webp', alt:'Habitación con cama doble y ventana de madera', caption:'Habitación'},
+      {src:'assets/finca-hotel-doradal/11.webp', alt:'Habitación con techo de madera y dos camas', caption:'Habitación con techo en madera'},
+      {src:'assets/finca-hotel-doradal/12.webp', alt:'Baño con lavamanos sobre mueble de madera', caption:'Baño'}
+    ],
+    detailsHeading:'Características de la finca hotel',
+    fullDetails:[
+      ['Terreno','8 cuadras (unas 5 hectáreas) en tierra caliente, con prados, árboles y zonas verdes.'],
+      ['Construcciones','Tres casas. La casa principal es de dos niveles, con corredores amplios y techo de madera.'],
+      ['Habitaciones','Habitaciones con aire acondicionado o ventilador, televisor y minibar; baños con acabados en madera. Número exacto de habitaciones y baños por confirmar.'],
+      ['Zonas sociales','Piscina, kiosko de palma, mesas exteriores, corredores con hamacas, mesa de ping pong, sala, cocina y comedor.'],
+      ['Uso productivo','Corral y báscula para ganado.'],
+      ['Precio','$2.500.000.000 COP. Escríbeme para recibir más fotos, video y coordinar una visita.'],
+      ['Condiciones generales','Información suministrada por el propietario. El comprador realiza su propia debida diligencia legal y técnica antes de avanzar.']
+    ],
+    accessHeading:'Doradal, Magdalena Medio antioqueño',
+    access:'A un kilómetro de la autopista Medellín–Bogotá y del pueblo de Doradal, muy cerca de Hacienda Nápoles. La ubicación exacta se comparte al coordinar una visita.',
+    hideUses:true,
+    details:false
+  }),
   hotelSanLuis: () => propertyPage({
     draft:'DISPONIBLE · DE CONTADO',
     name:'Hotel de cabañas en San Luis',
@@ -1564,6 +1606,7 @@ const pages = {
 function pageHero(title, text) { return `<section class="page-hero"><div class="container"><h1>${title}</h1><p class="lead">${text}</p></div></section>`; }
 
 function propertyCards() { return [
+  ['finca-hotel-doradal.html','Finca hotel en Doradal · $2.500 millones COP','Doradal · 8 cuadras · 3 casas · piscina · a 1 km de la autopista','assets/finca-hotel-doradal/01.webp','Piscina con kiosko de palma en la finca hotel de Doradal','Disponible'],
   ['finca-un-nivel-rionegro.html','Finca nueva de un solo nivel en Rionegro · $1.700 millones COP','Rionegro · lote de 1.800 m² · casa de 200 m² · 3 habitaciones con baño · estudio','assets/finca-un-nivel-rionegro/01.webp','Casa de un nivel con dos decks sobre una ladera verde','Disponible'],
   ['finca-santa-elena.html','Finca en Santa Elena con 4 casas independientes · $3.000 millones COP','Santa Elena, Medellín · unos 5.000 m² · 4 casas · 3 de ellas ya arrendadas','assets/finca-santa-elena/01.webp','Entradas independientes de las casas en Santa Elena','Disponible'],
   ['finca-dos-casas-guarne.html','Finca con dos casas independientes en Guarne · $870 millones COP','Guarne · 2.400 m² · 2 casas · 5 habitaciones · galpón','assets/finca-dos-casas-guarne/01.webp','Vista aérea de las dos casas de la finca en Guarne','Disponible'],
