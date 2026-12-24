@@ -1006,7 +1006,7 @@ const pages = {
     heroImage:'assets/lotes-santuario/foto-1.webp',
     heroAlt:'Lote campestre con pasto y vista a las montañas en Santuario',
     storyHeading:'Tierra con vista a las montañas del Oriente Antioqueño.',
-    story:'Siete lotes campestres en Santuario, en el Oriente Antioqueño, rodeados de montañas, vegetación nativa y aire limpio. Desde 3.928 m² hasta 15.000 m², para una casa de descanso, un proyecto familiar o una inversión en tierra en una de las regiones con mayor crecimiento de Antioquia. El lote 1 incluye casa y dos bodegas.',
+    story:'Siete lotes campestres en Santuario, en el Oriente Antioqueño, rodeados de montañas, vegetación nativa y aire limpio. Desde 3.928 m² hasta 15.000 m², cada uno con su propia matrícula independiente: matrícula al 100%. Tierra a su nombre, para guardar o disfrutar. El lote 1 incluye casa y dos bodegas.',
     facts:['7 lotes','Desde 3.928 m²','Desde 0,97 acres','≈ 4,3 ha','Casa y 2 bodegas','Desde $295M COP'],
     labels:['Disponibles','Área por lote','Área en acres','Área total disponible','Incluidas en el lote 1','Precio por lote'],
     recorridoHeading:'Conozca los lotes en video',
