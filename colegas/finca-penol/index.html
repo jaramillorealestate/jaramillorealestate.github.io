@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Finca en El Peñol · Fotos, video y descripción</title>
+<meta property="og:title" content="Finca en El Peñol · Fotos, video y descripción">
+<meta property="og:description" content="Material para publicar la finca, listo para guardar.">
+<meta property="og:image" content="https://jaramillorealestate.github.io/colegas/finca-penol/finca-penol-01.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#EDE7DB;color:#163221;font:16px/1.6 Poppins,sans-serif}
+main{max-width:760px;margin:auto;padding:24px 16px 48px}h1{font-size:25px;line-height:1.25;margin:0 0 6px}h2{font-size:19px;margin:32px 0 10px}p{margin:0 0 12px}
+.b{display:block;width:100%;padding:14px;border:0;border-radius:10px;background:#163221;color:#EDE7DB;font:500 16px Poppins,sans-serif;text-align:center;text-decoration:none;cursor:pointer;margin:10px 0}
+[hidden]{display:none!important}
+.b.s{background:#623A1D}.b:focus-visible,.d:focus-visible{outline:3px solid #623A1D;outline-offset:2px}
+.g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}figure{margin:0;background:#fff;border-radius:10px;overflow:hidden}
+figure img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}.d{display:block;padding:11px 8px;text-align:center;color:#623A1D;font-weight:500;font-size:14px}
+video{display:block;width:100%;max-width:340px;margin:auto;border-radius:10px;background:#000}pre{white-space:pre-wrap;background:#fff;border-radius:10px;padding:16px;font:15px/1.6 Poppins,sans-serif;margin:0}
+#m{min-height:24px;font-size:14px;color:#623A1D}
+</style></head><body><main>
+<h1>Finca con vista a la Piedra del Peñol</h1><p>Fotos, video y descripción, listos para guardar y publicar.</p>
+<button class="b" id="f" hidden>Guardar las 8 fotos</button>
+<button class="b" id="v" hidden>Guardar el video</button>
+<a class="b" id="z" href="finca-penol-fotos-y-video.zip" download>Descargar todo en el computador</a>
+<button class="b s" id="c">Copiar la descripción</button><p id="m" aria-live="polite"></p>
+<h2>Fotos</h2><div class="g" id="g"></div>
+<h2>Video</h2><video controls playsinline preload="metadata" poster="finca-penol-01.jpg" src="finca-penol-video.mp4"></video><a class="d" href="finca-penol-video.mp4" download>Descargar video</a>
+<h2>Descripción</h2><pre id="t">FINCA AMOBLADA CON VISTA A LA PIEDRA DEL PEÑOL
+El Peñol, Oriente Antioqueño
+
+Precio: $980.000.000 COP
+
+• Lote de 3.750 m²
+• Casa de 120 m², con 1 año de construida
+• 3 habitaciones y 2 baños
+• Sala, comedor y cocina abierta con isla
+• Carpintería en roble macizo y pisos en porcelanato
+• Corredor con vista a la Piedra del Peñol
+• Terraza en la cubierta con puntos de agua, energía y gas
+• Establo para caballos, gallinero y huerta
+• Parqueadero cubierto
+• Energía, agua, internet y gas
+• Estrato 3
+• Se entrega amoblada
+
+Formas de pago: contado. También se recibe el pago en dólares en Estados Unidos o una casa en Envigado como parte del pago, previa evaluación.
+
+La ubicación exacta se comparte al coordinar la visita.</pre>
+</main><script>
+const A=['Fachada y corredor','Frente y parqueadero cubierto','Terraza en la cubierta','Sala','Sala, comedor y cocina','Zona social','Cocina con isla','Habitación con baño'],$=i=>document.getElementById(i),m=$('m');
+const N=A.map((_,i)=>`finca-penol-0${i+1}.jpg`);
+$('g').innerHTML=A.map((a,i)=>`<figure><img src="${N[i]}" alt="${a}"><a class="d" href="${N[i]}" download>Descargar</a></figure>`).join('');
+$('c').onclick=async()=>{const t=$('t');try{await navigator.clipboard.writeText(t.textContent);m.textContent='Descripción copiada.'}catch(e){const r=document.createRange();r.selectNodeContents(t);const s=getSelection();s.removeAllRanges();s.addRange(r);m.textContent='Texto seleccionado: cópialo.'}};
+async function prep(btn,names,type){try{
+ if(!navigator.canShare||!matchMedia('(pointer:coarse)').matches)return;
+ const files=await Promise.all(names.map(async n=>{const r=await fetch(n);if(!r.ok)throw 0;return new File([await r.blob()],n,{type})}));
+ if(!navigator.canShare({files}))return;btn.hidden=false;
+ btn.onclick=async()=>{try{await navigator.share({files})}catch(e){if(e.name!=='AbortError')m.textContent='No se pudo abrir. Usa los botones Descargar de abajo.'}};
+}catch(e){}}
+prep($('f'),N,'image/jpeg').then(()=>prep($('v'),['finca-penol-video.mp4'],'video/mp4'));
+</script></body></html>
