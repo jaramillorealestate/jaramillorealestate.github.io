@@ -20,7 +20,8 @@ video{display:block;width:100%;max-width:340px;margin:auto;border-radius:10px;ba
 <h1>Finca con vista a la Piedra del Peñol</h1><p>Fotos, video y descripción, listos para guardar y publicar.</p>
 <button class="b" id="f" hidden>Guardar las 8 fotos</button>
 <button class="b" id="v" hidden>Guardar el video</button>
-<a class="b" id="z" href="finca-penol-fotos-y-video.zip" download>Descargar todo en el computador</a>
+<button class="b" id="a" hidden>Descargar las fotos y el video</button>
+<a class="b" id="z" href="finca-penol-fotos-y-video.zip" download>Descargar todo</a>
 <button class="b s" id="c">Copiar la descripción</button><p id="m" aria-live="polite"></p>
 <h2>Fotos</h2><div class="g" id="g"></div>
 <h2>Video</h2><video controls playsinline preload="metadata" poster="finca-penol-01.jpg" src="finca-penol-video.mp4"></video><a class="d" href="finca-penol-video.mp4" download>Descargar video</a>
@@ -50,11 +51,17 @@ const A=['Fachada y corredor','Frente y parqueadero cubierto','Terraza en la cub
 const N=A.map((_,i)=>`finca-penol-0${i+1}.jpg`);
 $('g').innerHTML=A.map((a,i)=>`<figure><img src="${N[i]}" alt="${a}"><a class="d" href="${N[i]}" download>Descargar</a></figure>`).join('');
 $('c').onclick=async()=>{const t=$('t');try{await navigator.clipboard.writeText(t.textContent);m.textContent='Descripción copiada.'}catch(e){const r=document.createRange();r.selectNodeContents(t);const s=getSelection();s.removeAllRanges();s.addRange(r);m.textContent='Texto seleccionado: cópialo.'}};
+const V='finca-penol-video.mp4',ua=navigator.userAgent,android=/Android/i.test(ua),ios=/iPhone|iPad|iPod/i.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1);
 async function prep(btn,names,type){try{
- if(!navigator.canShare||!matchMedia('(pointer:coarse)').matches)return;
+ if(!navigator.canShare)return false;
  const files=await Promise.all(names.map(async n=>{const r=await fetch(n);if(!r.ok)throw 0;return new File([await r.blob()],n,{type})}));
- if(!navigator.canShare({files}))return;btn.hidden=false;
+ if(!navigator.canShare({files}))return false;btn.hidden=false;
  btn.onclick=async()=>{try{await navigator.share({files})}catch(e){if(e.name!=='AbortError')m.textContent='No se pudo abrir. Usa los botones Descargar de abajo.'}};
-}catch(e){}}
-prep($('f'),N,'image/jpeg').then(()=>prep($('v'),['finca-penol-video.mp4'],'video/mp4'));
+ return true;
+}catch(e){return false}}
+if(android){$('z').hidden=true;const b=$('a');b.hidden=false;b.onclick=async()=>{b.disabled=true;
+ m.textContent='Descargando. Si el celular pregunta, toca Permitir.';
+ for(const n of [...N,V]){const l=document.createElement('a');l.href=n;l.download=n;document.body.append(l);l.click();l.remove();await new Promise(r=>setTimeout(r,900))}
+ m.textContent='Listo. Busca las fotos y el video en Descargas o en tu galería.';b.disabled=false}}
+else if(ios){$('z').hidden=true;m.textContent='Preparando las fotos…';prep($('f'),N,'image/jpeg').then(ok=>{m.textContent=ok?'':'Usa los botones Descargar de abajo.';return prep($('v'),[V],'video/mp4')})}
 </script></body></html>
