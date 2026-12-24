@@ -23,7 +23,7 @@ video{display:block;width:100%;max-height:70vh;border-radius:10px;background:#00
 <button class="b" id="f" hidden>Guardar las fotos</button>
 <button class="b" id="v" hidden>Guardar el video</button>
 <button class="b" id="a" hidden>Descargar las fotos</button>
-<a class="b" id="z" href="casa-vista-el-poblado.zip" download>Descargar todo</a>
+<button class="b" id="z">Descargar todo</button>
 <button class="b s" id="c">Copiar la descripción</button><p id="m" aria-live="polite"></p>
 <h2>Fotos</h2><div class="g" id="g"></div>
 
@@ -56,6 +56,19 @@ const S='casa-vista-el-poblado',A=["Jacuzzi con vista a la ciudad", "Fachada y j
 const N=A.map((_,i)=>S+'-'+String(i+1).padStart(2,'0')+'.jpg');
 $('g').innerHTML=A.map((a,i)=>`<figure><img src="${N[i]}" alt="${a}" loading="lazy"><a class="d" href="${N[i]}" download>Descargar</a></figure>`).join('');
 $('c').onclick=async()=>{const t=$('t');try{await navigator.clipboard.writeText(t.textContent);m.textContent='Descripción copiada.'}catch(e){const r=document.createRange();r.selectNodeContents(t);const s=getSelection();s.removeAllRanges();s.addRange(r);m.textContent='Texto seleccionado: cópialo.'}};
+const CT=Array.from({length:256},(_,n)=>{for(let k=0;k<8;k++)n=n&1?0xEDB88320^(n>>>1):n>>>1;return n>>>0});
+const crc=u=>{let c=-1;for(let i=0;i<u.length;i++)c=CT[(c^u[i])&255]^(c>>>8);return(c^-1)>>>0};
+$('z').onclick=async()=>{const b=$('z');b.disabled=true;m.textContent='Preparando la descarga…';try{
+ const E=new TextEncoder(),parts=[],cd=[];let off=0,cs=0;
+ for(const n of [...N,...(V?[V]:[]),'descripcion.txt']){let u;
+  if(n==='descripcion.txt')u=E.encode($('t').textContent);else{const r=await fetch(n);if(!r.ok)throw 0;u=new Uint8Array(await r.arrayBuffer())}
+  const q=E.encode(n),mk=(sz,sig,f)=>{const a=new Uint8Array(sz),d=new DataView(a.buffer);d.setUint32(0,sig,true);f(d);return a},c=crc(u);
+  const co=(d,o)=>{d.setUint16(o,20,true);d.setUint16(o+2,2048,true);d.setUint16(o+8,33,true);d.setUint32(o+10,c,true);d.setUint32(o+14,u.length,true);d.setUint32(o+18,u.length,true);d.setUint16(o+22,q.length,true)};
+  parts.push(mk(30,0x04034b50,d=>co(d,4)),q,u);
+  const h=mk(46,0x02014b50,d=>{d.setUint16(4,20,true);co(d,6);d.setUint32(42,off,true)});cd.push(h,q);cs+=46+q.length;off+=30+q.length+u.length}
+ const k=cd.length/2,end=new Uint8Array(22),d=new DataView(end.buffer);d.setUint32(0,0x06054b50,true);d.setUint16(8,k,true);d.setUint16(10,k,true);d.setUint32(12,cs,true);d.setUint32(16,off,true);
+ const l=document.createElement('a');l.href=URL.createObjectURL(new Blob([...parts,...cd,end],{type:'application/zip'}));l.download=S+'.zip';l.click();m.textContent='Listo. Búscala en Descargas.'
+}catch(e){m.textContent='No se pudo descargar. Usa los botones Descargar de abajo.'}b.disabled=false};
 const ua=navigator.userAgent,android=/Android/i.test(ua),ios=/iPhone|iPad|iPod/i.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1);
 async function prep(btn,names,type){try{
  if(!navigator.canShare)return false;

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Lote urbano en Copacabana · Fotos y descripción</title>
+<meta property="og:title" content="Lote urbano en Copacabana">
+<meta property="og:description" content="Material para publicar, listo para guardar.">
+<meta property="og:image" content="https://jaramillorealestate.github.io/colegas/lote-urbano-copacabana/lote-urbano-copacabana-01.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#EDE7DB;color:#163221;font:16px/1.6 Poppins,sans-serif}
+main{max-width:760px;margin:auto;padding:24px 16px 48px}h1{font-size:25px;line-height:1.25;margin:0 0 6px}h2{font-size:19px;margin:32px 0 10px}p{margin:0 0 12px}
+.b{display:block;width:100%;padding:14px;border:0;border-radius:10px;background:#163221;color:#EDE7DB;font:500 16px Poppins,sans-serif;text-align:center;text-decoration:none;cursor:pointer;margin:10px 0}
+[hidden]{display:none!important}.b.s{background:#623A1D}.b:focus-visible,.d:focus-visible,.v:focus-visible{outline:3px solid #623A1D;outline-offset:2px}
+.w{background:#623A1D;color:#EDE7DB;border-radius:10px;padding:12px 14px;font-weight:500}.pr{font-size:20px;font-weight:600}
+.v{display:inline-block;color:#623A1D;font-weight:500;font-size:14px;padding:6px 0;margin-bottom:6px}
+.g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}figure{margin:0;background:#fff;border-radius:10px;overflow:hidden}
+figure img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}.d{display:block;padding:11px 8px;text-align:center;color:#623A1D;font-weight:500;font-size:14px}
+video{display:block;width:100%;max-height:70vh;border-radius:10px;background:#000}pre{white-space:pre-wrap;background:#fff;border-radius:10px;padding:16px;font:15px/1.6 Poppins,sans-serif;margin:0}
+#m{min-height:24px;font-size:14px;color:#623A1D}
+</style></head><body><main>
+<a class="v" href="../">Ver todas las propiedades</a>
+<h1>Lote urbano en Copacabana</h1><p class="pr">USD $2.600.000</p>
+<button class="b" id="f" hidden>Guardar las fotos</button>
+<button class="b" id="v" hidden>Guardar el video</button>
+<button class="b" id="a" hidden>Descargar las fotos</button>
+<button class="b" id="z">Descargar todo</button>
+<button class="b s" id="c">Copiar la descripción</button><p id="m" aria-live="polite"></p>
+<h2>Fotos</h2><div class="g" id="g"></div>
+
+<h2>Descripción</h2><pre id="t">LOTE URBANO EN COPACABANA
+Copacabana, Antioquia
+
+Precio: USD $2.600.000
+
+• 8.805 m² según levantamiento topográfico
+• A 2 minutos del parque principal
+• A 1 minuto de la Autopista Norte
+• Para inversionistas y desarrolladores
+• Posible proyecto de vivienda, comercio y parqueaderos
+
+Los usos y la capacidad de construcción dependen de la normativa y de las autorizaciones correspondientes. El comprador hace sus propios estudios.
+
+Medidas aproximadas, según el propietario. La ubicación exacta se comparte al coordinar la visita.</pre>
+</main><script>
+const S='lote-urbano-copacabana',A=["Terreno abierto con árboles y vegetación en Copacabana", "Árboles y relieve del lote en Copacabana", "Vista del lote y su entorno inmediato"],V=null,$=i=>document.getElementById(i),m=$('m');
+const N=A.map((_,i)=>S+'-'+String(i+1).padStart(2,'0')+'.jpg');
+$('g').innerHTML=A.map((a,i)=>`<figure><img src="${N[i]}" alt="${a}" loading="lazy"><a class="d" href="${N[i]}" download>Descargar</a></figure>`).join('');
+$('c').onclick=async()=>{const t=$('t');try{await navigator.clipboard.writeText(t.textContent);m.textContent='Descripción copiada.'}catch(e){const r=document.createRange();r.selectNodeContents(t);const s=getSelection();s.removeAllRanges();s.addRange(r);m.textContent='Texto seleccionado: cópialo.'}};
+const CT=Array.from({length:256},(_,n)=>{for(let k=0;k<8;k++)n=n&1?0xEDB88320^(n>>>1):n>>>1;return n>>>0});
+const crc=u=>{let c=-1;for(let i=0;i<u.length;i++)c=CT[(c^u[i])&255]^(c>>>8);return(c^-1)>>>0};
+$('z').onclick=async()=>{const b=$('z');b.disabled=true;m.textContent='Preparando la descarga…';try{
+ const E=new TextEncoder(),parts=[],cd=[];let off=0,cs=0;
+ for(const n of [...N,...(V?[V]:[]),'descripcion.txt']){let u;
+  if(n==='descripcion.txt')u=E.encode($('t').textContent);else{const r=await fetch(n);if(!r.ok)throw 0;u=new Uint8Array(await r.arrayBuffer())}
+  const q=E.encode(n),mk=(sz,sig,f)=>{const a=new Uint8Array(sz),d=new DataView(a.buffer);d.setUint32(0,sig,true);f(d);return a},c=crc(u);
+  const co=(d,o)=>{d.setUint16(o,20,true);d.setUint16(o+2,2048,true);d.setUint16(o+8,33,true);d.setUint32(o+10,c,true);d.setUint32(o+14,u.length,true);d.setUint32(o+18,u.length,true);d.setUint16(o+22,q.length,true)};
+  parts.push(mk(30,0x04034b50,d=>co(d,4)),q,u);
+  const h=mk(46,0x02014b50,d=>{d.setUint16(4,20,true);co(d,6);d.setUint32(42,off,true)});cd.push(h,q);cs+=46+q.length;off+=30+q.length+u.length}
+ const k=cd.length/2,end=new Uint8Array(22),d=new DataView(end.buffer);d.setUint32(0,0x06054b50,true);d.setUint16(8,k,true);d.setUint16(10,k,true);d.setUint32(12,cs,true);d.setUint32(16,off,true);
+ const l=document.createElement('a');l.href=URL.createObjectURL(new Blob([...parts,...cd,end],{type:'application/zip'}));l.download=S+'.zip';l.click();m.textContent='Listo. Búscala en Descargas.'
+}catch(e){m.textContent='No se pudo descargar. Usa los botones Descargar de abajo.'}b.disabled=false};
+const ua=navigator.userAgent,android=/Android/i.test(ua),ios=/iPhone|iPad|iPod/i.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1);
+async function prep(btn,names,type){try{
+ if(!navigator.canShare)return false;
+ const files=await Promise.all(names.map(async n=>{const r=await fetch(n);if(!r.ok)throw 0;return new File([await r.blob()],n,{type})}));
+ if(!navigator.canShare({files}))return false;btn.hidden=false;
+ btn.onclick=async()=>{try{await navigator.share({files})}catch(e){if(e.name!=='AbortError')m.textContent='No se pudo abrir. Usa los botones Descargar de abajo.'}};
+ return true}catch(e){return false}}
+if(android){$('z').hidden=true;const b=$('a');b.hidden=false;b.onclick=async()=>{b.disabled=true;
+ m.textContent='Descargando. Si el celular pregunta, toca Permitir.';
+ for(const n of V?[...N,V]:N){const l=document.createElement('a');l.href=n;l.download=n;document.body.append(l);l.click();l.remove();await new Promise(r=>setTimeout(r,900))}
+ m.textContent='Listo. Búscalas en Descargas o en tu galería.';b.disabled=false}}
+else if(ios){$('z').hidden=true;m.textContent='Preparando las fotos…';prep($('f'),N,'image/jpeg').then(ok=>{m.textContent=ok?'':'Usa los botones Descargar de abajo.';return V&&prep($('v'),[V],'video/mp4')})}
+</script></body></html>
