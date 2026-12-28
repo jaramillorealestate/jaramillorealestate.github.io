@@ -330,21 +330,14 @@ const pages = {
     detailsHeading:'Conozca el local',
     fullDetails:[
       ['Salón y barra','El espacio cuenta con un salón de billares, zona de mesas y una barra de atención, como se aprecia en la galería.'],
-      ['Área de bebidas y almacenamiento','Las fotografías muestran distintas vistas del área de bebidas y almacenamiento, que forma parte del mismo local.'],
+      ['Área de bebidas y almacenamiento','El área de bebidas y almacenamiento forma parte del mismo local. Si desea ver más imágenes, escríbame por WhatsApp.'],
       ['Ubicación central','A tres cuadras del parque principal de Guarne y detrás de la capilla de Santa Ana. El acceso al local se encuentra en el nivel inferior del edificio.'],
       ['Precio y visitas','$750.000.000 COP, negociables. Escríbame para conversar sobre las condiciones de venta del inmueble y coordinar una visita.']
     ],
     accessHeading:'Cerca del parque principal de Guarne',
     access:'Ubicado en la zona urbana de Guarne, Antioquia, a tres cuadras del parque principal y detrás de la capilla de Santa Ana. Las indicaciones de llegada se comparten al coordinar la visita.',
     gallery:[
-      ['01-salon.webp','Vista amplia del salón de billares y la barra','Salón de billares'],
-      ['02-entrada-billar.webp','Entrada al local con vista hacia la barra y el salón','Entrada y barra'],
-      ['03-barra-bebidas.webp','Mostrador y refrigeradores del área de bebidas','Área de bebidas'],
-      ['04-almacenamiento.webp','Vista general del área de almacenamiento de bebidas','Almacenamiento · vista general'],
-      ['05-vista-amplia.webp','Vista amplia del área de bebidas con pasillo central','Área de bebidas · vista amplia'],
-      ['06-pasillo.webp','Pasillo interior entre las áreas de almacenamiento','Pasillo interior'],
-      ['07-vista-lateral.webp','Vista lateral de las áreas de almacenamiento y circulación','Almacenamiento · vista lateral'],
-      ['08-bebidas.webp','Otra perspectiva del espacio destinado a bebidas','Área de bebidas · otra perspectiva']
+      ['01-salon.webp','Vista amplia del salón de billares y la barra','Salón de billares']
     ].map(([file,alt,caption])=>({src:`assets/billares-guarne/${file}`,alt,caption})),
     details:false
   }),
